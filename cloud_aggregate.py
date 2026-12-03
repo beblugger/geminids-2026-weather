@@ -602,9 +602,22 @@ def render_overview(results, out_png: Path, t_now: dt.datetime, T_days: int):
 
 
 def write_dashboard(results, out_dir: Path, t_now: dt.datetime, T_days: int):
-    t_str = t_now.strftime("%Y-%m-%d %H:%M BJT")
+    t_str = t_now.strftime("%m/%d %H:%M BJT")
     t_badge = f"T-{T_days}d" if T_days > 0 else ("T-0d" if T_days == 0 else f"T+{-T_days}d")
     bust = t_now.strftime("%Y%m%d%H%M")
+
+    tpl_path = Path(__file__).resolve().parent / "template.html"
+    if tpl_path.exists():
+        html = (
+            tpl_path.read_text(encoding="utf-8")
+            .replace("{{UPDATED_AT}}", t_str)
+            .replace("{{T_BADGE}}", t_badge)
+            .replace("{{CACHE_BUST}}", bust)
+        )
+        (out_dir / "index.html").write_text(html, encoding="utf-8")
+        return
+
+    t_str_full = t_now.strftime("%Y-%m-%d %H:%M BJT")
 
     cards_html = []
     nav_html = []

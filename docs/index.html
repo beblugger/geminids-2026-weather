@@ -1,199 +1,2489 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>2026 双子座流星雨 · 观测夜云量实时追踪</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>活动报名 | 2026 双子座流星雨外出观测 · 思源星君（精雕出图版）</title>
   <style>
+    /* =========================================================================
+       思源星君 · 2026 双子座流星雨推送 · 精雕出图版 (v4)
+       美学语言：特种棉纸纤维肌理 × 35mm 暗房星空胶片 × 天文星历装帧 × 有机手绘印迹
+       ========================================================================= */
     :root {
-      --bg: #070b14;
-      --panel: #101827;
-      --border: #223250;
-      --text: #eaeef7;
-      --dim: #94a1ba;
-      --gold: #f0be70;
-      --accent: #7fb2ff;
+      /* Archival cotton paper palette */
+      --paper: #F5EFE4;
+      --paper-card: #FAF6EE;
+      --paper-vellum: #EFE5D3;
+      --paper-rule: #D6C9B4;
+      --paper-rule-strong: #BFA98B;
+      --ink: #192130;
+      --ink-2: #3E4859;
+      --ink-muted: #767C86;
+
+      /* Prussian midnight & darkroom film palette */
+      --night-bg: #0D1628;
+      --night-deep: #080E1B;
+      --night-surface: #131F36;
+      --night-edge: #243656;
+      --night-text: #F3EDE2;
+      --night-dim: #9CA9BE;
+      --night-faint: #677792;
+
+      /* Metasequoia copper, vermilion seal & celestial starlight */
+      --amber: #AE6223;
+      --amber-soft: #C98240;
+      --vermilion: #A93F28;
+      --vermilion-soft: rgba(169, 63, 40, 0.14);
+      --gold: #DFA85C;
+      --gold-bright: #F3C77C;
+      --star-blue: #8AB4E8;
+      --celestial: #2A4B7B;
+      --sage: #6CC4A1;
+
+      /* Typography (local high-craft Songti + clean Sans + tabular Mono) */
+      --font-serif: "FZXiaoBiaoSong-B05", "FZDaBiaoSong-B06", "FZBaoSong-Z04", "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+      --font-display: "FZDaBiaoSong-B06", "FZXiaoBiaoSong-B05", "Songti SC", "Noto Serif SC", serif;
+      --font-kai: "KaiTi", "AR PL UKai CN", "Kaiti SC", serif;
+      --font-sans: "Noto Sans CJK SC", -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+      --col-w: 730px;
+      --wide-w: 1000px;
     }
+
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
     body {
       margin: 0;
-      background: radial-gradient(circle at top, #121d33 0%, var(--bg) 55%);
-      color: var(--text);
-      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-      line-height: 1.5;
+      background-color: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15.5px;
+      line-height: 1.92;
+      letter-spacing: 0.25px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 56px; }
-    header {
-      border: 1px solid var(--border);
-      background: rgba(16, 24, 39, 0.88);
-      border-radius: 14px;
-      padding: 20px 18px;
-      margin-bottom: 18px;
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    /* =========================================================================
+       LAYERED PHYSICAL TEXTURE BANDS (Paper Fiber / Darkroom Film / Celestial Arcs)
+       ========================================================================= */
+    .band-paper {
+      position: relative;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(ellipse 110% 80% at 50% 0%, rgba(255, 252, 245, 0.55) 0%, transparent 65%),
+        radial-gradient(ellipse 120% 90% at 50% 100%, rgba(180, 152, 114, 0.14) 0%, transparent 72%),
+        url("media/paper_fiber_tile.png");
+      background-size: auto, auto, 420px 420px;
+      color: var(--ink);
+      padding: 78px 0 84px;
     }
-    .eyebrow {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+
+    /* Subtle archival folio side margin guides on wide screens */
+    .band-paper::before {
+      content: "";
+      position: absolute;
+      top: 32px;
+      bottom: 32px;
+      left: max(22px, calc(50% - 540px));
+      right: max(22px, calc(50% - 540px));
+      border-left: 1px solid rgba(180, 152, 114, 0.22);
+      border-right: 1px solid rgba(180, 152, 114, 0.22);
+      pointer-events: none;
+    }
+
+    .band-night {
+      position: relative;
+      background: linear-gradient(180deg, #0E182D 0%, var(--night-bg) 42%, var(--night-deep) 100%);
+      color: var(--night-text);
+      padding: 86px 0 90px;
+      overflow: hidden;
+    }
+    /* Analog astrophotography film grain + subtle nebula warmth */
+    .band-night::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        radial-gradient(660px 340px at 14% 12%, rgba(223, 168, 92, 0.10), transparent 72%),
+        radial-gradient(600px 380px at 88% 22%, rgba(138, 180, 232, 0.09), transparent 72%),
+        radial-gradient(520px 300px at 52% 92%, rgba(200, 93, 59, 0.07), transparent 70%),
+        url("media/film_grain_tile.png");
+      background-size: auto, auto, auto, 380px 380px;
+      opacity: 0.95;
+      pointer-events: none;
+    }
+
+    /* Engraved celestial graticule watermark in night bands */
+    .graticule-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      opacity: 0.22;
+      z-index: 0;
+    }
+
+    /* Organic Torn-Paper / Celestial-Dome Transitions between bands */
+    .edge-transition {
+      position: relative;
+      height: 44px;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+      margin-top: -1px;
+      margin-bottom: -1px;
+    }
+    .edge-transition svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    .edge-night-to-paper {
+      background: var(--night-deep);
+    }
+    .edge-paper-to-night {
+      background: var(--paper);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 420px 420px;
+    }
+
+    .col {
+      max-width: var(--col-w);
+      margin: 0 auto;
+      padding: 0 26px;
+      position: relative;
+      z-index: 2;
+    }
+    .col-wide {
+      max-width: var(--wide-w);
+      margin: 0 auto;
+      padding: 0 26px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* =========================================================================
+       1. HERO — 原创无水印水杉星空底图 + 弧线星历铭文 + 暗房光学辉光
+       ========================================================================= */
+    .hero-wrap {
+      background: var(--night-deep);
+      position: relative;
+    }
+    .hero {
+      position: relative;
+      width: 100%;
+      min-height: 660px;
+      max-height: 820px;
+      height: 86vh;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 46%;
+      transform: scale(1.03);
+      filter: contrast(1.06) saturate(1.04) brightness(0.90);
+    }
+    /* Optical film grain + subtle lens vignette + atmospheric transition */
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url("media/film_grain_tile.png");
+      background-size: 360px 360px;
+      opacity: 0.62;
+      mix-blend-mode: screen;
+      pointer-events: none;
+      z-index: 1;
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 85% 65% at 50% 42%, transparent 34%, rgba(6, 10, 20, 0.62) 100%),
+        linear-gradient(
+          180deg,
+          rgba(8, 14, 27, 0.62) 0%,
+          rgba(8, 14, 27, 0.12) 30%,
+          rgba(11, 19, 36, 0.28) 60%,
+          rgba(10, 17, 32, 0.90) 88%,
+          #080E1B 100%
+        );
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Fine brass framing lines inset inside hero like a collectible poster */
+    .hero-frame-border {
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(223, 168, 92, 0.24);
+      pointer-events: none;
+      z-index: 2;
+    }
+    .hero-frame-border::before,
+    .hero-frame-border::after {
+      content: "+";
+      position: absolute;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: rgba(243, 199, 124, 0.65);
+      line-height: 1;
+    }
+    .hero-frame-border::before { top: -7px; left: -5px; }
+    .hero-frame-border::after { bottom: -7px; right: -5px; }
+
+    .hero-topbar {
+      position: relative;
+      z-index: 3;
+      max-width: var(--wide-w);
+      width: 100%;
+      margin: 0 auto;
+      padding: 34px 38px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: rgba(243, 237, 226, 0.9);
       font-size: 12px;
+      letter-spacing: 1.8px;
+    }
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .hero-issue {
+      padding: 4px 13px;
+      border: 1px solid rgba(223, 168, 92, 0.45);
+      background: rgba(8, 14, 27, 0.48);
+      backdrop-filter: blur(6px);
+      color: var(--gold-bright);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 1.3px;
+      white-space: nowrap;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 3;
+      max-width: var(--col-w);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 26px 54px;
+      text-align: center;
+    }
+    /* Curved astrolabe coordinate inscription above title */
+    .hero-arc-svg {
+      width: 390px;
+      max-width: 92%;
+      height: 54px;
+      margin: 0 auto -8px;
+      overflow: visible;
+    }
+    .hero h1 {
+      margin: 0 0 16px;
+      font-family: var(--font-display);
+      font-size: clamp(32px, 5.4vw, 50px);
+      line-height: 1.24;
+      font-weight: 400;
+      color: #FBF7EF;
+      letter-spacing: 4px;
+      /* Subtle risograph / optical halation warm-amber depth */
+      text-shadow:
+        1.5px 1.5px 0 rgba(196, 94, 52, 0.36),
+        0 0 28px rgba(243, 199, 124, 0.24),
+        0 6px 26px rgba(0, 0, 0, 0.65);
+    }
+    .hero-sub {
+      margin: 0 auto;
+      max-width: 520px;
+      font-size: 15px;
+      line-height: 1.82;
+      color: rgba(243, 237, 226, 0.86);
+      text-wrap: balance;
+      letter-spacing: 0.6px;
+    }
+
+    /* Field Observatory Dispatch Ledger bridging Hero -> Paper */
+    .dispatch-bridge {
+      position: relative;
+      z-index: 4;
+      background: linear-gradient(180deg, var(--night-deep) 0%, var(--night-deep) 48%, transparent 48%);
+      padding: 0 24px 8px;
+    }
+    .dispatch-bridge-paper-bg {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      top: 48%;
+      background-color: var(--paper);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 420px 420px;
+      z-index: 0;
+    }
+    .dispatch-ledger {
+      position: relative;
+      z-index: 2;
+      max-width: var(--wide-w);
+      margin: 0 auto;
+      background-color: var(--paper-card);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 360px 360px;
+      border: 1px solid var(--paper-rule-strong);
+      box-shadow:
+        0 18px 46px rgba(8, 14, 27, 0.24),
+        inset 0 0 0 4px var(--paper-card),
+        inset 0 0 0 5px rgba(191, 169, 139, 0.45);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+    }
+    /* Subtle corner registration ticks on ledger */
+    .dispatch-item {
+      padding: 22px 22px 20px;
+      position: relative;
+    }
+    .dispatch-item + .dispatch-item::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 16px;
+      bottom: 16px;
+      width: 1px;
+      background: repeating-linear-gradient(
+        180deg,
+        var(--paper-rule-strong) 0 4px,
+        transparent 4px 8px
+      );
+    }
+    .dispatch-label {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      color: var(--amber);
+      font-weight: 600;
+      margin-bottom: 5px;
+    }
+    .dispatch-value {
+      font-family: var(--font-serif);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+    }
+    .dispatch-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+
+    /* =========================================================================
+       2. EDITORIAL TYPOGRAPHY & SECTION MOTIFS
+       ========================================================================= */
+    .lead-box {
+      text-align: center;
+      padding: 12px 10px 6px;
+      position: relative;
+    }
+    .lead-box p {
+      font-family: var(--font-serif);
+      font-size: 19.5px;
+      line-height: 1.95;
+      color: var(--ink);
+      margin: 0 0 12px;
+      text-wrap: balance;
+    }
+    .lead-box p.lead-accent {
+      color: var(--amber);
+      margin-bottom: 0;
+    }
+
+    .orbit-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 46px 0;
+    }
+    .orbit-divider svg {
+      width: 280px;
+      height: 30px;
+      overflow: visible;
+    }
+
+    .sec-head {
+      margin-bottom: 26px;
+    }
+    .sec-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 2px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: var(--amber);
+    }
+    .band-night .sec-eyebrow { color: var(--gold); }
+    .sec-eyebrow-rule {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, var(--paper-rule-strong), transparent);
+      max-width: 180px;
+    }
+    .band-night .sec-eyebrow-rule {
+      background: linear-gradient(90deg, rgba(223, 168, 92, 0.42), transparent);
+    }
+
+    h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-size: 29px;
+      line-height: 1.32;
+      font-weight: 400;
+      color: var(--ink);
+      letter-spacing: 1px;
+    }
+    .band-night h2 {
+      color: var(--night-text);
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.38);
+    }
+    h3 {
+      margin: 34px 0 14px;
+      font-family: var(--font-serif);
+      font-size: 18.5px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .band-night h3 { color: var(--gold-bright); }
+    p { margin: 0 0 16px; }
+    .band-paper p { color: var(--ink-2); }
+    .band-paper strong { color: var(--ink); font-weight: 600; }
+    .band-night p { color: var(--night-dim); }
+    .band-night strong { color: var(--night-text); font-weight: 600; }
+
+    /* Print blank placeholders */
+    .ph {
+      display: inline-block;
+      padding: 0 7px;
+      margin: 0 2px;
+      font-size: 0.91em;
+      font-weight: 600;
+      color: var(--vermilion);
+      background: rgba(169, 63, 40, 0.08);
+      border-bottom: 1.5px dashed rgba(169, 63, 40, 0.55);
+    }
+
+    /* =========================================================================
+       3. SCIENTIFIC APERTURE PLATE (GIF) & LETTERPRESS STAT SCULPTURES
+       ========================================================================= */
+    .aperture-plate {
+      margin: 30px 0 42px;
+      background-color: var(--paper-card);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 360px 360px;
+      border: 1px solid var(--paper-rule-strong);
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: 276px 1fr;
+      gap: 24px;
+      align-items: center;
+      position: relative;
+      box-shadow: 0 10px 26px rgba(25, 33, 48, 0.06);
+    }
+    .aperture-plate::before {
+      content: "FIG. 01 // ORBITAL STREAM";
+      position: absolute;
+      top: -10px;
+      left: 16px;
+      padding: 0 8px;
+      background: var(--paper);
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 1.4px;
+      color: var(--amber);
+    }
+    .aperture-stage {
+      position: relative;
+      background: var(--night-deep);
+      padding: 12px;
+      border: 1px solid #243656;
+      box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.7);
+    }
+    /* Fine brass eyepiece corner crosshairs */
+    .aperture-stage::before,
+    .aperture-stage::after {
+      content: "";
+      position: absolute;
+      width: 12px;
+      height: 12px;
+      border-color: rgba(223, 168, 92, 0.65);
+      border-style: solid;
+      pointer-events: none;
+    }
+    .aperture-stage::before { top: 6px; left: 6px; border-width: 1px 0 0 1px; }
+    .aperture-stage::after { bottom: 6px; right: 6px; border-width: 0 1px 1px 0; }
+    .aperture-stage img {
+      width: 100%;
+      max-width: 252px;
+      margin: 0 auto;
+      height: auto;
+    }
+    .aperture-meta .title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+    .aperture-meta p {
+      margin: 0 0 12px;
+      font-size: 13.8px;
+      line-height: 1.75;
+      color: var(--ink-muted);
+    }
+    .vernier-meta {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 1px;
+      color: var(--amber);
+      padding-top: 10px;
+      border-top: 1px dashed var(--paper-rule-strong);
+    }
+
+    /* Giant Letterpress / Risograph Offset Numerals (Replaces SaaS Stat Cards!) */
+    .almanac-metrics {
+      margin: 32px 0 10px;
+      padding: 24px 0 20px;
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1px solid var(--paper-rule-strong);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      position: relative;
+    }
+    .almanac-metrics::before {
+      content: "";
+      position: absolute;
+      top: 3px;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: var(--paper-rule-strong);
+    }
+    .metric-col {
+      position: relative;
+      padding-right: 14px;
+    }
+    .metric-col + .metric-col {
+      padding-left: 18px;
+      border-left: 1px solid var(--paper-rule);
+    }
+    .metric-kicker {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 1.6px;
+      color: var(--amber);
+      margin-bottom: 6px;
+    }
+    .metric-big {
+      font-family: var(--font-display);
+      font-size: 38px;
+      line-height: 1.1;
+      color: var(--ink);
+      letter-spacing: -0.5px;
+      /* Subtle printmaker copper misregistration shadow */
+      text-shadow: 2px 2px 0 rgba(196, 114, 58, 0.24);
+      margin-bottom: 8px;
+    }
+    .metric-big span {
+      font-size: 17px;
+      color: var(--amber);
+      margin-left: 3px;
+      text-shadow: none;
+    }
+    .metric-desc {
+      font-size: 12.8px;
+      line-height: 1.58;
+      color: var(--ink-muted);
+    }
+
+    /* =========================================================================
+       4. HORIZONTAL SCROLLING DECKS & DARKROOM CONTACT SHEET GALLERY
+       ========================================================================= */
+    .hscroll-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .hscroll-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .hscroll-hint {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--night-faint);
+      margin-right: 6px;
+      letter-spacing: 0.8px;
+    }
+    .nav-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(223, 168, 92, 0.38);
+      background: rgba(19, 31, 54, 0.85);
+      color: var(--night-text);
+      font-size: 15px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s ease;
+    }
+    .nav-btn:hover {
+      border-color: var(--gold-bright);
+      color: var(--gold-bright);
+      background: rgba(223, 168, 92, 0.16);
+    }
+
+    .hscroll-track {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 6px 2px 20px;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(223, 168, 92, 0.45) rgba(19, 31, 54, 0.6);
+    }
+    .hscroll-track::-webkit-scrollbar { height: 6px; }
+    .hscroll-track::-webkit-scrollbar-track { background: rgba(19, 31, 54, 0.7); }
+    .hscroll-track::-webkit-scrollbar-thumb { background: rgba(223, 168, 92, 0.48); }
+
+    /* Astrolabe Observatory Cards in Night Sky Band */
+    .sky-card {
+      flex: 1 0 282px;
+      scroll-snap-align: start;
+      background: linear-gradient(165deg, rgba(22, 35, 60, 0.88), rgba(12, 21, 38, 0.94));
+      border: 1px solid var(--night-edge);
+      padding: 22px 22px 20px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    /* Fine brass scale tick bar along top edge */
+    .sky-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: repeating-linear-gradient(
+        90deg,
+        rgba(223, 168, 92, 0.42) 0 1px,
+        transparent 1px 12px
+      );
+    }
+    .sky-card-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
       letter-spacing: 1.4px;
       color: var(--gold);
-      margin: 0 0 6px;
     }
-    h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
-    .meta { margin: 0; font-size: 13px; color: var(--dim); }
-    .meta strong { color: var(--text); }
-    .nav {
+    .sky-card-badge.blue { color: var(--star-blue); }
+    .sky-card-badge.sage { color: var(--sage); }
+    .sky-card h4 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 19px;
+      color: var(--night-text);
+    }
+    .sky-card p {
+      margin: 0;
+      font-size: 13.8px;
+      line-height: 1.78;
+      color: var(--night-dim);
+    }
+
+    /* Observatory Atlas Plate */
+    .atlas-shell {
+      margin-top: 26px;
+      background: var(--night-deep);
+      border: 1px solid rgba(223, 168, 92, 0.28);
+      padding: 14px;
+      box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45);
+      position: relative;
+    }
+    .atlas-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2px 6px 12px;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(36, 54, 86, 0.8);
+      margin-bottom: 12px;
+    }
+    .atlas-bar-title {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--night-dim);
+      letter-spacing: 0.6px;
+    }
+    .zoom-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 14px;
+      border: 1px solid rgba(223, 168, 92, 0.5);
+      background: rgba(223, 168, 92, 0.12);
+      color: var(--gold-bright);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.6px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .zoom-btn:hover {
+      background: rgba(223, 168, 92, 0.24);
+      border-color: var(--gold-bright);
+    }
+    .atlas-shell img {
+      width: 100%;
+      height: auto;
+      cursor: zoom-in;
+    }
+
+    /* Field Etiquette Panel */
+    .tips-panel {
+      margin-top: 42px;
+      padding: 28px 30px;
+      background: rgba(16, 27, 48, 0.78);
+      border: 1px solid var(--night-edge);
+      border-left: 3px solid var(--gold);
+      position: relative;
+    }
+    .tips-panel h3 { margin-top: 0; margin-bottom: 12px; }
+    .etiquette-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .etiquette-pill {
+      padding: 5px 13px;
+      background: rgba(8, 14, 27, 0.72);
+      border: 1px solid rgba(223, 168, 92, 0.28);
+      font-size: 12.5px;
+      color: var(--night-text);
+    }
+    .etiquette-pill span {
+      font-family: var(--font-mono);
+      color: var(--gold);
+      margin-right: 6px;
+    }
+
+    /* =========================================================================
+       5. MOUNTED ARCHIVAL PRINT, SKY-GRADIENT TIMELINE, BANQUET SLIP & ALMANAC LEAF
+       ========================================================================= */
+    .backup-sites {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin: 14px 0 28px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+    .site-chip {
+      padding: 4px 12px;
+      background: var(--paper-card);
+      border: 1px solid var(--paper-rule-strong);
+      color: var(--ink);
+      font-size: 12.8px;
+    }
+    .site-chip.primary {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: var(--paper-card);
+      font-weight: 600;
+    }
+
+    /* Mounted Archival Print with subtle organic tilt & corner photo-mounts */
+    figure.mounted-print {
+      margin: 34px 0 42px;
+      padding: 0;
+    }
+    .mount-frame {
+      position: relative;
+      background: var(--paper-card);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 360px 360px;
+      padding: 14px 14px 36px;
+      border: 1px solid var(--paper-rule-strong);
+      box-shadow: 0 16px 36px rgba(25, 33, 48, 0.12);
+      transform: rotate(-1.8deg);
+      transition: transform 0.35s ease;
+    }
+    .mount-frame:hover { transform: rotate(0deg); }
+    /* Archival dark photo-corners */
+    .mount-frame::before,
+    .mount-frame::after {
+      content: "";
+      position: absolute;
+      width: 24px;
+      height: 24px;
+      background: linear-gradient(135deg, rgba(25, 33, 48, 0.72) 50%, transparent 50%);
+      pointer-events: none;
+      z-index: 3;
+    }
+    .mount-frame::before { top: 10px; left: 10px; }
+    .mount-frame::after {
+      bottom: 32px;
+      right: 10px;
+      transform: rotate(180deg);
+    }
+    .mount-frame img {
+      width: 100%;
+      height: auto;
+      cursor: zoom-in;
+      filter: contrast(1.03) saturate(0.96);
+    }
+    .mount-stamp {
+      position: absolute;
+      bottom: 10px;
+      left: 16px;
+      right: 16px;
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 1px;
+      color: var(--ink-muted);
+    }
+
+    .callout-vellum {
+      margin: 24px 0;
+      padding: 18px 22px;
+      background: rgba(235, 221, 198, 0.62);
+      border: 1px solid rgba(174, 98, 35, 0.28);
+      border-left: 3px solid var(--amber);
+    }
+    .callout-vellum p {
+      margin: 0;
+      color: var(--ink);
+      font-size: 14.8px;
+    }
+
+    /* Sky-Gradient Night Timeline (Dusk Terracotta -> Midnight -> Dawn Amber) */
+    .sky-timeline {
+      list-style: none;
+      margin: 24px 0 38px;
+      padding: 4px 0 4px 30px;
+      position: relative;
+    }
+    .sky-timeline::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 10px;
+      bottom: 10px;
+      width: 3px;
+      border-radius: 3px;
+      background: linear-gradient(
+        180deg,
+        #C86D3B 0%,
+        #355382 32%,
+        #0D1628 66%,
+        #DFA85C 100%
+      );
+    }
+    .sky-timeline li {
+      position: relative;
+      padding: 0 0 24px 12px;
+    }
+    .sky-timeline li:last-child { padding-bottom: 0; }
+    .sky-timeline li::before {
+      content: "";
+      position: absolute;
+      left: -28px;
+      top: 5px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 2.5px solid var(--amber);
+      box-shadow: 0 0 0 3px var(--paper);
+    }
+    .sky-timeline li:nth-child(2)::before { border-color: #355382; }
+    .sky-timeline li:nth-child(3)::before { border-color: #0D1628; background: var(--gold); }
+    .sky-timeline li:nth-child(4)::before { border-color: #DFA85C; }
+    .tl-time {
+      font-family: var(--font-serif);
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 3px;
+    }
+    .tl-desc { color: var(--ink-2); font-size: 15px; }
+
+    /* Club Provides — Clean Architectural Ledger Columns */
+    .provides-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      margin: 18px 0 30px;
+      border-top: 1.5px solid var(--ink);
+      border-bottom: 1px solid var(--paper-rule-strong);
+      background: rgba(250, 246, 238, 0.65);
+    }
+    .provide-card {
+      padding: 20px 18px;
+    }
+    .provide-card + .provide-card {
+      border-left: 1px solid var(--paper-rule);
+    }
+    .provide-icon {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--amber);
+      letter-spacing: 1.4px;
+      margin-bottom: 6px;
+    }
+    .provide-card h4 {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: 16.5px;
+      color: var(--ink);
+    }
+    .provide-card p {
+      margin: 0;
+      font-size: 13.5px;
+      line-height: 1.7;
+      color: var(--ink-muted);
+    }
+
+    /* 推浪鱼餐厅 · 复古中式暖席水牌 (Authentic Paper Menu Slip + Distressed Vermilion Seal!) */
+    .banquet-plaque {
+      margin: 28px 0 42px;
+      padding: 28px 30px 26px;
+      background-color: #F4EBDA;
+      background-image:
+        radial-gradient(ellipse 90% 80% at 50% 50%, rgba(255, 250, 240, 0.5), rgba(186, 152, 108, 0.14)),
+        url("media/paper_fiber_tile.png");
+      background-size: auto, 340px 340px;
+      border: 1.5px solid #9E4B2B;
+      box-shadow:
+        inset 0 0 0 5px #F4EBDA,
+        inset 0 0 0 6px rgba(158, 75, 43, 0.42),
+        0 12px 30px rgba(40, 24, 12, 0.08);
+      position: relative;
+    }
+    .banquet-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid rgba(158, 75, 43, 0.28);
+      gap: 12px;
+    }
+    .banquet-title {
+      font-family: var(--font-display);
+      font-size: 21px;
+      color: #6E2D18;
+      letter-spacing: 3px;
+    }
+    .banquet-sub {
+      font-family: var(--font-kai);
+      font-size: 14px;
+      color: #8E5838;
+      letter-spacing: 1px;
+    }
+    .banquet-columns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px 24px;
+    }
+    .banquet-item {
+      font-family: var(--font-serif);
+      font-size: 15px;
+      color: #2E2118;
+      padding-bottom: 7px;
+      border-bottom: 1px dotted rgba(158, 75, 43, 0.26);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .banquet-item::before {
+      content: "◇";
+      font-size: 9px;
+      color: #B86538;
+    }
+    /* Distressed Vermilion Seal with real SVG #ink-rough displacement */
+    .vermilion-seal {
+      position: absolute;
+      right: 22px;
+      bottom: 18px;
+      width: 56px;
+      height: 56px;
+      transform: rotate(-7deg);
+      opacity: 0.84;
+      pointer-events: none;
+    }
+
+    /* 历法 × 教育部 · 撕页年历批注笺 (Deckle-edge Almanac Leaf + Distressed Stamp!) */
+    .almanac-leaf-wrap {
+      margin: 48px 0 22px;
+      position: relative;
+      transform: rotate(-1.6deg);
+      filter: drop-shadow(0 14px 26px rgba(25, 33, 48, 0.13));
+    }
+    .almanac-torn-top {
+      height: 16px;
+      width: 100%;
+      overflow: hidden;
+      line-height: 0;
+    }
+    .almanac-leaf {
+      background-color: var(--paper-card);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 360px 360px;
+      border: 1px solid var(--paper-rule-strong);
+      border-top: none;
+      padding: 20px 30px 28px;
+      position: relative;
+    }
+    .almanac-leaf-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+      border-bottom: 1px double var(--paper-rule-strong);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 1.4px;
+      color: var(--amber);
+    }
+    .almanac-leaf p {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      line-height: 1.9;
+      color: var(--ink);
+      margin: 0 0 12px;
+      padding-right: 96px;
+    }
+    .almanac-leaf p.punchline {
+      margin-bottom: 0;
+      color: var(--vermilion);
+      font-weight: 700;
+    }
+    .cet6-stamp {
+      position: absolute;
+      right: 24px;
+      bottom: 16px;
+      width: 86px;
+      height: 86px;
+      transform: rotate(11deg);
+      opacity: 0.85;
+      pointer-events: none;
+    }
+
+    /* =========================================================================
+       6. 35MM DARKROOM CONTACT SHEET GALLERY (往期实拍 + 烤红薯实拍无缝融入)
+       ========================================================================= */
+    .filmstrip-shell {
+      position: relative;
+      padding: 20px 0;
+      background: rgba(6, 10, 19, 0.72);
+      border-top: 1px solid rgba(223, 168, 92, 0.22);
+      border-bottom: 1px solid rgba(223, 168, 92, 0.22);
+    }
+    /* Continuous 35mm sprocket perforation rails top & bottom */
+    .sprocket-rail {
+      height: 14px;
+      width: 100%;
+      background-image: repeating-linear-gradient(
+        90deg,
+        transparent 0 10px,
+        rgba(223, 168, 92, 0.24) 10px 22px,
+        transparent 22px 32px
+      );
+      opacity: 0.85;
+      margin-bottom: 14px;
+    }
+    .sprocket-rail.bottom {
+      margin-bottom: 0;
+      margin-top: 10px;
+    }
+    .photo-card {
+      flex: 0 0 364px;
+      scroll-snap-align: start;
+      background: #0E1728;
+      border: 1px solid #243656;
+      padding: 10px 10px 16px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+    .photo-card:hover {
+      border-color: rgba(223, 168, 92, 0.62);
+      transform: translateY(-2px);
+    }
+    .film-rebate-top {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 1.2px;
+      color: rgba(223, 168, 92, 0.72);
+      padding: 0 2px 7px;
+    }
+    .photo-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #050912;
+      overflow: hidden;
+      border: 1px solid rgba(243, 237, 226, 0.12);
+    }
+    .photo-stage::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      box-shadow: inset 0 0 34px rgba(0, 0, 0, 0.42);
+      background-image: url("media/film_grain_tile.png");
+      background-size: 320px 320px;
+      opacity: 0.35;
+      pointer-events: none;
+    }
+    .photo-stage img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      cursor: zoom-in;
+      transition: transform 0.45s ease;
+    }
+    .photo-card:hover .photo-stage img { transform: scale(1.03); }
+    .photo-stage img.pos-top { object-position: center 22%; }
+    .photo-stage img.real-potato {
+      object-position: center 48%;
+      filter: contrast(1.08) saturate(0.88) sepia(0.16) brightness(0.88);
+    }
+    .photo-meta {
+      padding: 13px 4px 2px;
+    }
+    .photo-title {
+      font-family: var(--font-serif);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--night-text);
+      margin: 0 0 5px;
+    }
+    .photo-desc {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.66;
+      color: var(--night-dim);
+    }
+
+    /* =========================================================================
+       7. FIELD KIT CHECKLIST & PHYSICAL BOARDING PASS TICKET
+       ========================================================================= */
+    .kit-sheet {
+      margin-top: 22px;
+      background-color: var(--paper-card);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 380px 380px;
+      border: 1.5px solid var(--ink);
+      box-shadow:
+        inset 0 0 0 4px var(--paper-card),
+        inset 0 0 0 5px rgba(191, 169, 139, 0.5),
+        0 12px 28px rgba(25, 33, 48, 0.06);
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    .kit-col {
+      padding: 22px 20px;
+    }
+    .kit-col + .kit-col {
+      border-left: 1px dashed var(--paper-rule-strong);
+    }
+    .kit-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      letter-spacing: 1.4px;
+      font-weight: 700;
+      color: var(--amber);
+      margin-bottom: 5px;
+    }
+    .kit-col.warm .kit-tag { color: var(--vermilion); }
+    .kit-col.utility .kit-tag { color: var(--celestial); }
+    .kit-col h4 {
+      margin: 0 0 14px;
+      font-family: var(--font-serif);
+      font-size: 18px;
+      color: var(--ink);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--paper-rule);
+    }
+    .kit-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      font-size: 14px;
+      line-height: 1.82;
+      color: var(--ink-2);
+    }
+    .kit-list li {
+      position: relative;
+      padding-left: 22px;
+      margin-bottom: 8px;
+    }
+    .kit-list li::before {
+      content: "□";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--amber);
+      font-size: 13px;
+    }
+    /* Hand-drawn red ink underline emphasis */
+    .hand-mark {
+      color: var(--vermilion);
+      font-weight: 600;
+      background-image: linear-gradient(120deg, rgba(169, 63, 40, 0.14) 0%, rgba(169, 63, 40, 0.06) 100%);
+      padding: 0 3px;
+      border-bottom: 1.5px wavy rgba(169, 63, 40, 0.65);
+    }
+
+    /* Registration + Physical Boarding Pass Ticket */
+    .reg-layout {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: 1fr 248px;
+      gap: 28px;
+      align-items: start;
+    }
+    .rule-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+    .rule-list li {
+      display: grid;
+      grid-template-columns: 32px 1fr;
+      gap: 10px;
+      padding-bottom: 15px;
+      border-bottom: 1px solid var(--paper-rule);
+      font-size: 14.8px;
+      color: var(--ink-2);
+    }
+    .rule-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .rule-num {
+      font-family: var(--font-display);
+      font-size: 17px;
+      color: var(--amber);
+    }
+
+    /* Physical Boarding Pass Ticket with side semicircular tear-notches */
+    .boarding-ticket {
+      position: relative;
+      background-color: var(--paper-card);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 320px 320px;
+      border: 1.5px solid var(--ink);
+      box-shadow: 0 14px 32px rgba(25, 33, 48, 0.11);
+      overflow: hidden;
+      transform: rotate(1.5deg);
+      transition: transform 0.3s ease;
+    }
+    .boarding-ticket:hover { transform: rotate(0deg); }
+    .ticket-top {
+      background: var(--night-bg);
+      color: var(--night-text);
+      padding: 13px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 1.4px;
+    }
+    .ticket-top strong { color: var(--gold-bright); }
+    .ticket-route {
+      padding: 12px 16px 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px dashed var(--paper-rule-strong);
+      position: relative;
+      font-family: var(--font-serif);
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    /* Semicircular punch-out notches on ticket waist */
+    .ticket-route::before,
+    .ticket-route::after {
+      content: "";
+      position: absolute;
+      bottom: -8px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--paper);
+      border: 1.5px solid var(--ink);
+    }
+    .ticket-route::before { left: -9px; }
+    .ticket-route::after { right: -9px; }
+    .ticket-body {
+      padding: 18px 18px 16px;
+      text-align: center;
+    }
+    .qr-box {
+      width: 162px;
+      height: 162px;
+      margin: 0 auto 12px;
+      background: var(--paper);
+      border: 1.5px solid rgba(174, 98, 35, 0.48);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--amber);
+      font-family: var(--font-serif);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .ticket-serial {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      letter-spacing: 1.2px;
+      color: var(--ink-muted);
+      margin-top: 6px;
+    }
+
+    /* =========================================================================
+       8. WEATHER APPENDIX GALLERY
+       ========================================================================= */
+    .weather-tabs {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-top: 14px;
+      margin: 18px 0 20px;
     }
-    .pill {
-      display: inline-block;
-      padding: 6px 12px;
-      border-radius: 999px;
-      background: #17233a;
-      border: 1px solid #2b3f63;
-      color: var(--text);
-      text-decoration: none;
+    .weather-tab {
+      padding: 6px 14px;
+      border: 1px solid var(--night-edge);
+      background: rgba(19, 31, 54, 0.85);
+      color: var(--night-dim);
       font-size: 13px;
+      cursor: pointer;
+      transition: all 0.2s ease;
     }
-    .pill:hover { border-color: var(--gold); color: var(--gold); }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 16px;
+    .weather-tab:hover,
+    .weather-tab.active {
+      border-color: var(--gold);
+      color: var(--gold-bright);
+      background: rgba(223, 168, 92, 0.14);
     }
-    .card {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
+    .weather-card {
+      flex: 0 0 434px;
+      scroll-snap-align: start;
+      background: var(--night-deep);
+      border: 1px solid var(--night-edge);
+      padding: 11px;
+      transition: border-color 0.2s ease;
     }
-    .card-head {
+    .weather-card:hover { border-color: rgba(223, 168, 92, 0.55); }
+    .weather-card-tag {
       display: flex;
       justify-content: space-between;
-      align-items: flex-start;
-      gap: 10px;
-      margin-bottom: 10px;
+      align-items: center;
+      padding: 4px 6px 10px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--night-dim);
     }
-    .card h2 { margin: 0 0 3px; font-size: 16px; color: var(--gold); }
-    .sub { margin: 0; font-size: 12px; color: var(--dim); }
-    .stat {
-      text-align: right;
-      font-size: 12px;
-      white-space: nowrap;
-      color: var(--dim);
+    .weather-card-tag strong {
+      font-family: var(--font-sans);
+      color: var(--gold-bright);
+      font-weight: 600;
     }
-    .stat strong { display: block; font-size: 15px; color: var(--text); }
-    .stat strong.gold { color: var(--gold); }
-    .card img {
+    .weather-card img { width: 100%; height: auto; cursor: zoom-in; }
+    .weather-legend {
+      margin-top: 18px;
+      padding: 14px 18px;
+      background: rgba(19, 31, 54, 0.65);
+      border: 1px solid var(--night-edge);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 12.5px;
+      color: var(--night-dim);
+    }
+
+    /* =========================================================================
+       9. FOOTER & LIGHTBOX
+       ========================================================================= */
+    footer.site-footer {
+      background-color: var(--paper);
+      background-image: url("media/paper_fiber_tile.png");
+      background-size: 420px 420px;
+      padding: 52px 24px 68px;
+      text-align: center;
+    }
+    .footer-credits {
+      font-size: 13px;
+      color: var(--ink-muted);
+      letter-spacing: 0.8px;
+      margin-bottom: 24px;
+    }
+    .footer-badge-wrap {
+      max-width: 440px;
+      margin: 0 auto;
+    }
+    .footer-badge-wrap img {
       width: 100%;
       height: auto;
-      display: block;
-      border-radius: 8px;
+      border-radius: 12px;
+      box-shadow: 0 10px 26px rgba(25, 33, 48, 0.08);
     }
-    footer {
-      margin-top: 24px;
-      text-align: center;
-      font-size: 12px;
-      color: var(--dim);
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(6, 10, 20, 0.94);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      cursor: zoom-out;
     }
-    footer a { color: var(--accent); text-decoration: none; }
+    .lightbox.open { display: flex; }
+    .lightbox-inner {
+      max-width: 96vw;
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      cursor: default;
+    }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 82vh;
+      width: auto;
+      height: auto;
+      border: 1px solid var(--night-edge);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.7);
+    }
+    .lightbox-caption { font-size: 13px; color: var(--night-dim); text-align: center; }
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 22px;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid rgba(243, 237, 226, 0.28);
+      background: rgba(13, 22, 40, 0.88);
+      color: var(--night-text);
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .dispatch-ledger { grid-template-columns: repeat(2, 1fr); }
+      .dispatch-item:nth-child(3)::before { display: none; }
+      .dispatch-item:nth-child(3),
+      .dispatch-item:nth-child(4) { border-top: 1px dashed var(--paper-rule-strong); }
+      .provides-grid,
+      .kit-sheet,
+      .almanac-metrics { grid-template-columns: 1fr; }
+      .provide-card + .provide-card,
+      .kit-col + .kit-col,
+      .metric-col + .metric-col {
+        border-left: none;
+        border-top: 1px dashed var(--paper-rule-strong);
+        padding-left: 0;
+        padding-top: 18px;
+      }
+      .banquet-columns { grid-template-columns: repeat(2, 1fr); }
+      .reg-layout { grid-template-columns: 1fr; }
+      .boarding-ticket { max-width: 280px; margin: 0 auto; }
+    }
+    @media (max-width: 640px) {
+      .hero { min-height: 540px; height: 76vh; }
+      .hero-frame-border { inset: 10px; }
+      .hero-topbar { padding: 22px 22px 0; font-size: 11px; letter-spacing: 0.8px; }
+      .hero-issue { font-size: 10px; padding: 3px 9px; }
+      .band-paper, .band-night { padding: 54px 0; }
+      .band-paper::before { display: none; }
+      .col, .col-wide { padding: 0 18px; }
+      .aperture-plate { grid-template-columns: 1fr; }
+      .sky-card { flex-basis: 84vw; }
+      .photo-card { flex-basis: 84vw; }
+      .weather-card { flex-basis: 88vw; }
+      .hscroll-hint { display: none; }
+      h2 { font-size: 24px; }
+      .dispatch-value { font-size: 14.5px; }
+      .vermilion-seal, .cet6-stamp { opacity: 0.48; }
+      .almanac-leaf p { padding-right: 0; }
+    }
   </style>
 </head>
 <body>
-  <div class="wrap">
-    <header>
-      <p class="eyebrow">GEMINIDS 2026 // AUTO-UPDATED CLOUD TRACKER · T-8d</p>
-      <h1>2026 双子座流星雨 · 观测夜多模式云量追踪</h1>
-      <p class="meta">最近自动刷新：<strong>2026-12-04 02:08 BJT</strong>（GitHub Actions 每 3 小时抓取 8 确定性模式 + 4 集合预报自动重绘）</p>
-      <div class="nav">
-        <a class="pill" href="#yld">野鹿荡 · 32%</a><a class="pill" href="#dongtan">东滩 · 69%</a><a class="pill" href="#qdh">千岛湖 · 56%</a><a class="pill" href="#shexian">歙县 · 63%</a><a class="pill" href="#minhang">闵行校区 · 87%</a>
-        <a class="pill" href="cloud_all.png?v=202612040208" target="_blank" rel="noopener">5地全景大图 ↗</a>
-        <a class="pill" href="meta.json?v=202612040208" target="_blank" rel="noopener">meta.json</a>
+
+  <!-- =======================================================================
+       GLOBAL SVG ARTISTIC FILTER LIBRARY (Organic Ink Roughness & Torn Deckle)
+       ======================================================================= -->
+  <svg width="0" height="0" style="position:absolute;" aria-hidden="true">
+    <defs>
+      <!-- Hand-stamped porous ink distortion for seals -->
+      <filter id="ink-rough" x="-10%" y="-10%" width="120%" height="120%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.065" numOctaves="3" seed="12" result="noise"/>
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.3" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+      <!-- Organic cotton-rag torn deckle paper edge -->
+      <filter id="deckle-edge" x="-5%" y="-25%" width="110%" height="150%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.032 0.14" numOctaves="4" seed="26" result="tear"/>
+        <feDisplacementMap in="SourceGraphic" in2="tear" scale="6.5" xChannelSelector="R" yChannelSelector="G"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <!-- =======================================================================
+       HERO — 原创无水印水杉仰拍星空 + 弧线星历铭文 + 野外观测总览卡
+       ======================================================================= -->
+  <div class="hero-wrap">
+    <header class="hero">
+      <img class="hero-bg" src="media/cover.jpg" alt="仰望东台黄海森林公园水杉林与双子座流星雨星空" />
+      <div class="hero-frame-border" aria-hidden="true"></div>
+
+      <div class="hero-topbar">
+        <div class="brand-mark">
+          <svg width="28" height="22" viewBox="0 0 36 26" fill="none" aria-hidden="true">
+            <ellipse cx="18" cy="13" rx="15" ry="6.2" transform="rotate(-18 18 13)" stroke="#DFA85C" stroke-width="1.2" stroke-opacity="0.88"/>
+            <path d="M22 4.5L23.3 9.2L28 10.5L23.3 11.8L22 16.5L20.7 11.8L16 10.5L20.7 9.2L22 4.5Z" fill="#F3C77C"/>
+            <circle cx="8.5" cy="17.2" r="1.8" fill="#8AB4E8"/>
+          </svg>
+          <span>思源星君 · SJTU 天协</span>
+        </div>
+        <span class="hero-issue">EXPEDITION // 2026.12</span>
+      </div>
+
+      <div class="hero-content">
+        <!-- Curved Astrolabe Arc Inscription -->
+        <svg class="hero-arc-svg" viewBox="0 0 420 62" aria-hidden="true">
+          <defs>
+            <path id="heroArcPath" d="M 32,54 Q 210,4 388,54" fill="none"/>
+          </defs>
+          <path d="M 46,56 Q 210,14 374,56" fill="none" stroke="rgba(223,168,92,0.34)" stroke-width="0.9" stroke-dasharray="2 5"/>
+          <text font-family="ui-monospace, Menlo, monospace" font-size="10.2" letter-spacing="2.8" fill="#F3C77C" opacity="0.92">
+            <textPath href="#heroArcPath" startOffset="50%" text-anchor="middle">✦  32°52′N · 120°52′E · GEMINIDS 2026  ✦</textPath>
+          </text>
+        </svg>
+
+        <h1>双子座流星雨外出观测</h1>
+        <p class="hero-sub">走出上海泛黄的光污染夜空，去黄海之滨的水杉林下，守候整夜零月光干扰的冬季天象盛宴。</p>
       </div>
     </header>
-    <main class="grid">
-      
-        <article class="card" id="yld">
-          <div class="card-head">
-            <div>
-              <h2>主选 · 东台黄海森林公园</h2>
-              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 18:00 – 20:00　适宜度 72</p>
-            </div>
-            <div class="stat">
-              <span class="k">中位云量</span><strong>32%</strong>
-              <span class="k">P(&lt;30%)</span><strong class="gold">10%</strong>
-            </div>
-          </div>
-          <a href="sites/cloud_yld.png?v=202612040208" target="_blank" rel="noopener">
-            <img src="sites/cloud_yld.png?v=202612040208" alt="主选 · 东台黄海森林公园 逐小时云量预报" loading="lazy">
-          </a>
-        </article>
-        <article class="card" id="dongtan">
-          <div class="card-head">
-            <div>
-              <h2>备选 01 · 崇明东滩</h2>
-              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 20:00 – 22:00　适宜度 62</p>
-            </div>
-            <div class="stat">
-              <span class="k">中位云量</span><strong>69%</strong>
-              <span class="k">P(&lt;30%)</span><strong class="gold">10%</strong>
-            </div>
-          </div>
-          <a href="sites/cloud_dongtan.png?v=202612040208" target="_blank" rel="noopener">
-            <img src="sites/cloud_dongtan.png?v=202612040208" alt="备选 01 · 崇明东滩 逐小时云量预报" loading="lazy">
-          </a>
-        </article>
-        <article class="card" id="qdh">
-          <div class="card-head">
-            <div>
-              <h2>备选 02 · 千岛湖</h2>
-              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 01:00 – 03:00　适宜度 63</p>
-            </div>
-            <div class="stat">
-              <span class="k">中位云量</span><strong>56%</strong>
-              <span class="k">P(&lt;30%)</span><strong class="gold">5%</strong>
-            </div>
-          </div>
-          <a href="sites/cloud_qdh.png?v=202612040208" target="_blank" rel="noopener">
-            <img src="sites/cloud_qdh.png?v=202612040208" alt="备选 02 · 千岛湖 逐小时云量预报" loading="lazy">
-          </a>
-        </article>
-        <article class="card" id="shexian">
-          <div class="card-head">
-            <div>
-              <h2>备选 03 · 安徽歙县</h2>
-              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 22:00 – 00:00　适宜度 59</p>
-            </div>
-            <div class="stat">
-              <span class="k">中位云量</span><strong>63%</strong>
-              <span class="k">P(&lt;30%)</span><strong class="gold">5%</strong>
-            </div>
-          </div>
-          <a href="sites/cloud_shexian.png?v=202612040208" target="_blank" rel="noopener">
-            <img src="sites/cloud_shexian.png?v=202612040208" alt="备选 03 · 安徽歙县 逐小时云量预报" loading="lazy">
-          </a>
-        </article>
-        <article class="card" id="minhang">
-          <div class="card-head">
-            <div>
-              <h2>校内加场参考 · 极大夜</h2>
-              <p class="sub">12/13 18:00 → 12/14 06:00 · 最佳窗口 03:00 – 05:00　适宜度 34</p>
-            </div>
-            <div class="stat">
-              <span class="k">中位云量</span><strong>87%</strong>
-              <span class="k">P(&lt;30%)</span><strong class="gold">3%</strong>
-            </div>
-          </div>
-          <a href="sites/cloud_minhang.png?v=202612040208" target="_blank" rel="noopener">
-            <img src="sites/cloud_minhang.png?v=202612040208" alt="校内加场参考 · 极大夜 逐小时云量预报" loading="lazy">
-          </a>
-        </article>
-    </main>
-    <footer>
-      数据源：ECMWF · NOAA/NCEP · DWD · UKMO · Météo-France · JMA · CMA · ECCC（经 Open-Meteo）<br>
-      模式预报非实况，出发前请结合 METAR 与风云四号 / 葵花九号卫星云图复核。
-    </footer>
+
+    <div class="dispatch-bridge">
+      <div class="dispatch-bridge-paper-bg" aria-hidden="true"></div>
+      <div class="dispatch-ledger">
+        <div class="dispatch-item">
+          <div class="dispatch-label">01 // DATE</div>
+          <div class="dispatch-value">12/12 晚 → 12/13 早</div>
+          <div class="dispatch-note">周六下午校内大巴出发</div>
+        </div>
+        <div class="dispatch-item">
+          <div class="dispatch-label">02 // SITE</div>
+          <div class="dispatch-value">东台黄海森林公园</div>
+          <div class="dispatch-note">紧邻野鹿荡暗夜保护区</div>
+        </div>
+        <div class="dispatch-item">
+          <div class="dispatch-label">03 // MOONLESS</div>
+          <div class="dispatch-value">19:24 月落 · 无月光</div>
+          <div class="dispatch-note">月面亮区仅 10%，近 10h 纯黑</div>
+        </div>
+        <div class="dispatch-item">
+          <div class="dispatch-label">04 // WEATHER</div>
+          <div class="dispatch-value">行前 4 天评估决策</div>
+          <div class="dispatch-note">天气不合适取消并全额退款</div>
+        </div>
+      </div>
+    </div>
   </div>
+
+  <!-- =======================================================================
+       PAPER BAND 01 — 开篇导语 + 流星雨基础 + 印刷体数据雕塑
+       ======================================================================= -->
+  <section class="band-paper">
+    <div class="col">
+      <div class="lead-box">
+        <p>看腻了上海带有光污染的泛黄的夜空？一直向往着别人星空摄影中绝美的画面？</p>
+        <p class="lead-accent">12 月 12–13 日，我们终于可以愉快地走出交大校园，去远离光污染的地方看流星啦</p>
+      </div>
+
+      <!-- 思源星君 Star-Orbit Divider -->
+      <div class="orbit-divider" aria-hidden="true">
+        <svg viewBox="0 0 280 30" fill="none">
+          <line x1="0" y1="15" x2="104" y2="15" stroke="#BFA98B" stroke-width="0.9"/>
+          <line x1="176" y1="15" x2="280" y2="15" stroke="#BFA98B" stroke-width="0.9"/>
+          <ellipse cx="140" cy="15" rx="25" ry="8.2" transform="rotate(-14 140 15)" stroke="#AE6223" stroke-width="1.15" stroke-opacity="0.78"/>
+          <ellipse cx="140" cy="15" rx="18" ry="5.4" transform="rotate(-14 140 15)" stroke="#2A4B7B" stroke-width="0.6" stroke-dasharray="2 3" stroke-opacity="0.5"/>
+          <path d="M144 6.5L145.3 11.4L150.2 12.7L145.3 14L144 18.9L142.7 14L137.8 12.7L142.7 11.4L144 6.5Z" fill="#AE6223"/>
+          <circle cx="123" cy="18.6" r="1.9" fill="#2A4B7B"/>
+        </svg>
+      </div>
+
+      <!-- 01 什么是流星雨 -->
+      <div class="sec-head">
+        <div class="sec-eyebrow">
+          <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#AE6223" stroke-width="1.1"/>
+            <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#AE6223"/>
+          </svg>
+          <span>01 // METEOR SHOWER BASICS</span>
+          <span class="sec-eyebrow-rule"></span>
+        </div>
+        <h2>什么是流星雨？</h2>
+      </div>
+
+      <p>宇宙中的碎片高速进入地球大气，产生尘埃和等离子体尾迹，连同灼热的碎片本体构成流星。大部分的流星体都比沙砾还要小，因此几乎所有流星体都会在大气层内烧尽，不会击中地球的表面，能够撞击到地球表面的碎片称为<strong>陨石</strong>。</p>
+
+      <p>夜空中一点发射出许多的流星，星坠如雨，故称流星雨。数量格外庞大或表现不寻常的流星雨会被称为<strong>流星暴</strong>，每小时流星可超 1,000 颗。理论上每个晴朗的晚上都可能有流星，只要你多抬头望望天；而流星雨爆发时观测到流星的概率会大大增加。</p>
+
+      <!-- 图位 1：观测视口式科学图板（小画幅防糊 + 铜框十字刻度） -->
+      <div class="aperture-plate" style="display:block;padding:18px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap;">
+          <div class="title" style="margin:0;">双子座流星体粒子点云 · 3D 交互轨道</div>
+          <a href="https://www.meteorshowers.org/view/Geminids" target="_blank" rel="noopener"
+             style="font-family:var(--font-mono);font-size:11px;letter-spacing:0.8px;color:var(--amber);text-decoration:none;border:1px solid rgba(174,98,35,0.4);padding:4px 10px;background:rgba(250,246,238,0.85);">
+            全屏交互查看 ↗
+          </a>
+        </div>
+        <div style="position:relative;width:100%;aspect-ratio:16/10;min-height:320px;background:#060B16;border:1px solid #243656;overflow:hidden;border-radius:3px;">
+          <iframe src="https://www.meteorshowers.org/view/Geminids"
+                  title="3D Geminids Meteor Stream Interactive Canvas (meteorshowers.org)"
+                  loading="lazy"
+                  allowfullscreen
+                  style="width:100%;height:100%;border:0;display:block;background:#060B16;"></iframe>
+        </div>
+        <div class="aperture-meta" style="margin-top:14px;">
+          <p style="margin:0 0 8px;">地球每年 12 月穿过小行星 (3200) 法厄同留下的粒子带。可直接拖拽旋转或滚轮缩放上方 3D 太阳系视图，观察地球穿越双子座流星体轨道带的实时空间关系。</p>
+          <div class="vernier-meta">PARENT: (3200) PHAETHON  ·  MEDIAN VEL: 35 KM/S  ·  SOURCE: METEORSHOWERS.ORG</div>
+        </div>
+      </div>
+
+      <!-- 02 双子座流星雨是从双子座来的吗 -->
+      <div class="sec-head" style="margin-top: 46px;">
+        <div class="sec-eyebrow">
+          <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#AE6223" stroke-width="1.1"/>
+            <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#AE6223"/>
+          </svg>
+          <span>02 // RADIANT &amp; 3200 PHAETHON</span>
+          <span class="sec-eyebrow-rule"></span>
+        </div>
+        <h2>双子座流星雨是从双子座来的吗？</h2>
+      </div>
+
+      <p><strong>并非。</strong>同源流星的轨迹丛本是一系列平行线，中心投影在视觉上交于一点，就是所谓<strong>辐射点</strong>。人们习惯以辐射点在天球上对应的星座或恒星命名，但实际上还是在太阳系内的。</p>
+
+      <p>大多数流星雨源自彗星的碎片，但是双子座流星雨较为特殊，是 <strong>3200 号近地小行星法厄同（Phaethon）</strong>轨道上的屑粒所衍生的。</p>
+
+      <p>今年的活跃期是 12 月 4 日至 17 日，极大值预计出现在北京时间 <strong>12 月 14 日 12:00–21:00</strong>，预计天顶每小时约出现 150 颗，流星体速度中位数 35 km/s。本次外出夜月面亮区仅约 10%，<strong>19:24 月落后整夜无月光干扰</strong>。</p>
+
+      <!-- Letterpress Sculptural Metrics (No boxy web cards!) -->
+      <div class="almanac-metrics">
+        <div class="metric-col">
+          <div class="metric-kicker">PEAK WINDOW</div>
+          <div class="metric-big">12/14<span>极大</span></div>
+          <div class="metric-desc">活跃期 12/4–12/17 · 极大 12:00–21:00 BJT</div>
+        </div>
+        <div class="metric-col">
+          <div class="metric-kicker">HOURLY RATE</div>
+          <div class="metric-big">~150<span>ZHR</span></div>
+          <div class="metric-desc">全年最稳定盛大的流星雨 · 速度 35 km/s</div>
+        </div>
+        <div class="metric-col">
+          <div class="metric-kicker">MOONSET</div>
+          <div class="metric-big">19:24<span>月落</span></div>
+          <div class="metric-desc">外出夜月面照度仅 10%，之后整夜无月光</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organic Celestial Dome Arch: Paper -> Midnight Sky -->
+  <div class="edge-transition edge-paper-to-night" aria-hidden="true">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,44 L0,28 Q720,-8 1440,28 L1440,44 Z" fill="#0E182D" filter="url(#deckle-edge)"/>
+      <path d="M0,30 Q720,-6 1440,30" fill="none" stroke="#DFA85C" stroke-width="1" stroke-opacity="0.5"/>
+    </svg>
+  </div>
+
+  <!-- =======================================================================
+       NIGHT BAND 02 — 当夜看什么 + 全夜星空观测时间轴 + 怎么观赏
+       ======================================================================= -->
+  <section class="band-night">
+    <!-- Subtle Celestial Sphere Coordinate Graticule Background -->
+    <svg class="graticule-bg" viewBox="0 0 1200 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="960" cy="180" r="320" fill="none" stroke="#8AB4E8" stroke-width="0.6" stroke-dasharray="3 6"/>
+      <circle cx="960" cy="180" r="520" fill="none" stroke="#DFA85C" stroke-width="0.5" stroke-dasharray="2 8"/>
+      <path d="M-80,460 Q580,260 1280,540" fill="none" stroke="#DFA85C" stroke-width="0.7" opacity="0.55"/>
+      <path d="M220,-40 Q420,480 280,1040" fill="none" stroke="#8AB4E8" stroke-width="0.5" stroke-dasharray="4 6"/>
+    </svg>
+
+    <div class="col-wide">
+      <div class="hscroll-header">
+        <div class="sec-head" style="margin-bottom:0;">
+          <div class="sec-eyebrow">
+            <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+              <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#DFA85C" stroke-width="1.1"/>
+              <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#F3C77C"/>
+            </svg>
+            <span>03 // NIGHT TARGETS · 12/12–13 · DONGTAI</span>
+            <span class="sec-eyebrow-rule"></span>
+          </div>
+          <h2>当夜看什么？</h2>
+        </div>
+        <div class="hscroll-controls">
+          <span class="hscroll-hint">横向滑动速览</span>
+          <button class="nav-btn" type="button" data-scroll-prev="skyDeck" aria-label="向左滚动">‹</button>
+          <button class="nav-btn" type="button" data-scroll-next="skyDeck" aria-label="向右滚动">›</button>
+        </div>
+      </div>
+
+      <div class="hscroll-track" id="skyDeck">
+        <article class="sky-card">
+          <div class="sky-card-badge">✦ ZENITH 89° · 主角整夜高悬</div>
+          <h4>双子座辐射点</h4>
+          <p><strong>19:30 后升起</strong>，随着夜深一路攀升，<strong>02:08 达 89° 近天顶</strong>，整夜可见。月落后无需等待，随时抬头都有机会邂逅流星。</p>
+        </article>
+        <article class="sky-card">
+          <div class="sky-card-badge blue">✦ SOLAR SYSTEM · 诸行星接力</div>
+          <h4>诸行星接力</h4>
+          <p>上半夜<strong>土星</strong>高挂南天（19:04 达 58°），同步可看海王星与整夜高挂的天王星；后半夜<strong>木星</strong>（22:44 升，04:28 达 70°）与<strong>火星</strong>（23:24 升，05:04 达 69°）登场；黎明前<strong>金星（启明星）</strong>和<strong>水星</strong> 03:44 升起。</p>
+        </article>
+        <article class="sky-card">
+          <div class="sky-card-badge sage">✦ DEEP SKY · 望远镜与摄影党福利</div>
+          <h4>星团、双星与深空</h4>
+          <p>前半夜有 M31、M33、M45 昴星团与英仙座双星团，还可以用望远镜看辇道增七与天大将军一等经典双星；午夜前后猎户座大星云（M42）、御夫座三星团（M36/37/38）、M35、蟹状星云（M1）和鬼星团（M44）轮番登顶，带相机的同学可顺手拍玫瑰星云、马头/火焰星云与 M81/M82。</p>
+        </article>
+      </div>
+
+      <!-- 图位 3：重绘统一版全夜星空观测时间轴 -->
+      <div class="atlas-shell">
+        <div class="atlas-bar">
+          <span class="atlas-bar-title">ATLAS PLATE // 2026-12-12/13 夜 · 全夜星空观测星历长卷（JPL DE421 · 左右滑动）</span>
+          <button class="zoom-btn" type="button"
+                  data-lightbox-src="media/atlas_scroll.png"
+                  data-lightbox-cap="2026-12-12/13 夜 · 东台黄海森林公园全夜星空观测星历长卷">
+            ⛶ 放大查看完整星历
+          </button>
+        </div>
+        <div style="overflow-x:auto;-webkit-overflow-scrolling:touch;background:#080F1E;padding:6px 0;">
+          <img src="media/atlas_scroll.png"
+               alt="2026-12-12夜全夜星空观测星历长卷"
+               style="height:560px;width:auto;max-width:none;display:block;"
+               data-lightbox="2026-12-12/13 夜 · 东台黄海森林公园全夜星空观测星历长卷" />
+        </div>
+      </div>
+
+      <div class="tips-panel">
+        <h3>✦ 怎么观赏流星雨？</h3>
+        <p><strong>用肉眼，躺着看，这样看到的天区最大。</strong>用望远镜反而因为视场小容易错失流星。不过当天还是会带上望远镜，因为难得来趟暗区多看看别的~</p>
+        <p style="margin-bottom:0;">本次活动社团会负责现场观测指导（认星座、指辐射点、讲解当夜目标及基础拍摄指导）。开始观测前建议预留 15 分钟适应黑暗环境；观测过程中尽量不使用电子产品及其他强光源。尤其注意不要对着他人眼睛、相机。</p>
+        <div class="etiquette-row">
+          <div class="etiquette-pill"><span>01</span>肉眼躺看视野最广</div>
+          <div class="etiquette-pill"><span>02</span>预留 15 分钟暗适应</div>
+          <div class="etiquette-pill"><span>03</span>少用强光源 · 勿照他人与相机</div>
+          <div class="etiquette-pill"><span>04</span>骨干全程认星与拍摄指导</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organic Torn Cotton-Paper Edge: Midnight Sky -> Warm Paper -->
+  <div class="edge-transition edge-night-to-paper" aria-hidden="true">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,44 L0,18 Q720,42 1440,14 L1440,44 Z" fill="#F5EFE4" filter="url(#deckle-edge)"/>
+    </svg>
+  </div>
+
+  <!-- =======================================================================
+       PAPER BAND 03 — 去哪看 + 行程与提供 + 推浪鱼暖席水牌 + 六级撕页年历笺
+       ======================================================================= -->
+  <section class="band-paper">
+    <div class="col">
+      <!-- 04 去哪看 -->
+      <div class="sec-head">
+        <div class="sec-eyebrow">
+          <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#AE6223" stroke-width="1.1"/>
+            <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#AE6223"/>
+          </svg>
+          <span>04 // DESTINATION &amp; BACKUP SITES</span>
+          <span class="sec-eyebrow-rule"></span>
+        </div>
+        <h2>去哪看？</h2>
+      </div>
+
+      <p>本次计划去<strong>江苏东台黄海森林公园</strong>（紧邻盐城野鹿荡暗夜保护区）。同时保留<strong>崇明东滩</strong>、<strong>千岛湖</strong>、<strong>安徽歙县</strong>作为备选，视天气情况灵活决定。</p>
+
+      <div class="backup-sites">
+        <span class="site-chip primary">主选 · 东台黄海森林公园</span>
+        <span>备选：</span>
+        <span class="site-chip">崇明东滩</span>
+        <span class="site-chip">千岛湖</span>
+        <span class="site-chip">安徽歙县</span>
+      </div>
+
+      <!-- Mounted Archival Print with photo corners & slight tactile tilt -->
+      <figure class="mounted-print">
+        <div class="mount-frame">
+          <img src="media/park_aerial.jpg"
+               alt="东台黄海森林公园水杉林航拍"
+               data-lightbox="江苏东台黄海森林公园水杉林航拍（图源：盐城市发改委）" />
+          <div class="mount-stamp">
+            <span>东台黄海森林公园 · 万亩水杉林</span>
+            <span>LOC // 32.875°N 120.875°E · 图源：盐城市发改委</span>
+          </div>
+        </div>
+      </figure>
+
+      <p><strong>关于天气：</strong>今年 12 月华东云量变数很大，目前尚无法保证成行，<strong>最终将在活动开始前 4 天评估天气决定</strong>，结果第一时间在活动微信群通知（最新多模式云量追踪见<a href="#weather-appendix" style="color:var(--amber);font-weight:600;text-decoration:none;border-bottom:1px solid rgba(174,98,35,0.45);">文末附录 ↓</a>）。</p>
+
+      <div class="callout-vellum">
+        <p><strong>✦ 周一极大夜 · 校内观测预告：</strong>另外，今年极大落在 <strong>12 月 14 日（周一）</strong>；若当天上海天气合适，我们计划也在<strong>校内组织观测</strong>，具体安排视当天天气另行通知。</p>
+      </div>
+
+      <div class="orbit-divider" aria-hidden="true">
+        <svg viewBox="0 0 280 30" fill="none">
+          <line x1="0" y1="15" x2="104" y2="15" stroke="#BFA98B" stroke-width="0.9"/>
+          <line x1="176" y1="15" x2="280" y2="15" stroke="#BFA98B" stroke-width="0.9"/>
+          <ellipse cx="140" cy="15" rx="25" ry="8.2" transform="rotate(-14 140 15)" stroke="#AE6223" stroke-width="1.15" stroke-opacity="0.78"/>
+          <path d="M144 6.5L145.3 11.4L150.2 12.7L145.3 14L144 18.9L142.7 14L137.8 12.7L142.7 11.4L144 6.5Z" fill="#AE6223"/>
+          <circle cx="123" cy="18.6" r="1.9" fill="#2A4B7B"/>
+        </svg>
+      </div>
+
+      <!-- 05 行程与我们提供什么 -->
+      <div class="sec-head">
+        <div class="sec-eyebrow">
+          <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#AE6223" stroke-width="1.1"/>
+            <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#AE6223"/>
+          </svg>
+          <span>05 // ITINERARY &amp; PROVISIONS</span>
+          <span class="sec-eyebrow-rule"></span>
+        </div>
+        <h2>行程与我们提供什么</h2>
+      </div>
+
+      <ol class="sky-timeline">
+        <li>
+          <div class="tl-time">12/12 下午（具体集合时间群内通知）</div>
+          <div class="tl-desc">校内指定上车点集合，乘大巴出发；</div>
+        </li>
+        <li>
+          <div class="tl-time">12/12 傍晚 · 暮色初沉</div>
+          <div class="tl-desc">抵达黄海森林公园，安顿休息区并统一用<strong>晚饭</strong>；</div>
+        </li>
+        <li>
+          <div class="tl-time">12/12 入夜后 · 纯黑暗夜</div>
+          <div class="tl-desc">社团带队认星、架设望远镜并开展整夜观测；</div>
+        </li>
+        <li>
+          <div class="tl-time">12/13 清晨 · 拂晓返程</div>
+          <div class="tl-desc">自由决定是否看日出，上午集合乘大巴返校。</div>
+        </li>
+      </ol>
+
+      <h3>社团提供</h3>
+      <div class="provides-grid">
+        <div class="provide-card">
+          <div class="provide-icon">01 // DINNER</div>
+          <h4>统一晚饭</h4>
+          <p>到达场地后在<strong>推浪鱼餐厅</strong>统一安排团餐，吃饱喝暖再迎冬夜。</p>
+        </div>
+        <div class="provide-card">
+          <div class="provide-icon">02 // OPTICS</div>
+          <h4>现场指导与望远镜</h4>
+          <p>社团骨干全程带看指导，并携带望远镜供观测行星、双星与深空目标。</p>
+        </div>
+        <div class="provide-card">
+          <div class="provide-icon">03 // SHELTER</div>
+          <h4>休息空间</h4>
+          <p>现场提供<strong>帐篷</strong>，同时会<strong>协调启用室内空间</strong>供避风休息。</p>
+        </div>
+      </div>
+
+      <!-- 推浪鱼餐厅 · 复古宣纸暖席水牌 + 朱红印章 -->
+      <div class="banquet-plaque">
+        <div class="banquet-head">
+          <span class="banquet-title">推浪鱼 · 冬夜暖席单</span>
+          <span class="banquet-sub">十二菜一汤 · 附点心水果主食</span>
+        </div>
+        <div class="banquet-columns">
+          <div class="banquet-item">功夫鲈鱼</div>
+          <div class="banquet-item">苏北头道菜</div>
+          <div class="banquet-item">冬瓜排骨</div>
+          <div class="banquet-item">肉沫炖蛋</div>
+          <div class="banquet-item">黑椒牛仔骨</div>
+          <div class="banquet-item">杏鲍菇炒肉片</div>
+          <div class="banquet-item">番茄牛腩</div>
+          <div class="banquet-item">炸小酥肉</div>
+          <div class="banquet-item">鱼香肉丝</div>
+          <div class="banquet-item">番茄炒蛋</div>
+          <div class="banquet-item">时蔬</div>
+          <div class="banquet-item">紫菜蛋汤</div>
+          <div class="banquet-item">点心</div>
+          <div class="banquet-item">水果</div>
+          <div class="banquet-item">主食</div>
+        </div>
+        <!-- Distressed Vermilion Seal with real SVG #ink-rough texture -->
+        <svg class="vermilion-seal" viewBox="0 0 64 64" aria-hidden="true">
+          <g filter="url(#ink-rough)">
+            <rect x="4" y="4" width="56" height="56" rx="4" fill="none" stroke="#A93F28" stroke-width="2.6"/>
+            <rect x="8.5" y="8.5" width="47" height="47" rx="2" fill="none" stroke="#A93F28" stroke-width="0.9"/>
+            <text x="32" y="29" text-anchor="middle" font-family="FZDaBiaoSong-B06, Songti SC, serif" font-size="16" fill="#A93F28" letter-spacing="2">冬夜</text>
+            <text x="32" y="49" text-anchor="middle" font-family="FZDaBiaoSong-B06, Songti SC, serif" font-size="16" fill="#A93F28" letter-spacing="2">暖席</text>
+          </g>
+        </svg>
+      </div>
+
+      <!-- 历法 × 教育部 · 撕页年历笺 + 油墨印章 -->
+      <div class="almanac-leaf-wrap">
+        <div class="almanac-torn-top" aria-hidden="true">
+          <svg viewBox="0 0 700 16" preserveAspectRatio="none" style="width:100%;height:100%;">
+            <path d="M0,16 L0,8 L700,8 L700,16 Z" fill="#FAF6EE" filter="url(#deckle-edge)"/>
+          </svg>
+        </div>
+        <aside class="almanac-leaf">
+          <div class="almanac-leaf-header">
+            <span>ALMANAC NOTE // 阳历十二月中旬</span>
+            <span>GEMINIDS × CET-6</span>
+          </div>
+          <p>可惜的是，因为公历是阳历，双子座流星雨的极大期总是在 12 月 13 日前后。因为教育部的规定，六级总是在 12 月的第 2/3 个周末举办。</p>
+          <p class="punchline">于是，历法和教育部带给了我们宿命般的冲突，双子座流星雨，和大学英语六级，几乎一定会撞上——先祝大家顺利上岸！</p>
+          <!-- Distressed Circular Ink Stamp -->
+          <svg class="cet6-stamp" viewBox="0 0 96 96" aria-hidden="true">
+            <g filter="url(#ink-rough)">
+              <circle cx="48" cy="48" r="42" fill="none" stroke="#A93F28" stroke-width="2.2"/>
+              <circle cx="48" cy="48" r="36" fill="none" stroke="#A93F28" stroke-width="0.9" stroke-dasharray="3 2"/>
+              <text x="48" y="44" text-anchor="middle" font-family="FZDaBiaoSong-B06, Songti SC, serif" font-size="15" fill="#A93F28" letter-spacing="2">祝顺利</text>
+              <text x="48" y="64" text-anchor="middle" font-family="FZDaBiaoSong-B06, Songti SC, serif" font-size="17" fill="#A93F28" letter-spacing="3">上岸</text>
+            </g>
+          </svg>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organic Celestial Dome Arch: Paper -> Darkroom Film Band -->
+  <div class="edge-transition edge-paper-to-night" aria-hidden="true">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,44 L0,26 Q720,-4 1440,26 L1440,44 Z" fill="#0E182D" filter="url(#deckle-edge)"/>
+      <path d="M0,28 Q720,-2 1440,28" fill="none" stroke="#DFA85C" stroke-width="1" stroke-opacity="0.45"/>
+    </svg>
+  </div>
+
+  <!-- =======================================================================
+       NIGHT BAND 04 — 往期现场 · 35mm 暗房接触印样横滑画廊（含烤焦红薯实拍）
+       ======================================================================= -->
+  <section class="band-night">
+    <div class="col-wide">
+      <div class="hscroll-header">
+        <div class="sec-head" style="margin-bottom:0;">
+          <div class="sec-eyebrow">
+            <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+              <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#DFA85C" stroke-width="1.1"/>
+              <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#F3C77C"/>
+            </svg>
+            <span>06 // CONTACT SHEET · 2025 GEMINIDS</span>
+            <span class="sec-eyebrow-rule"></span>
+          </div>
+          <h2>往期现场</h2>
+        </div>
+        <div class="hscroll-controls">
+          <span class="hscroll-hint">35MM ROLL · 右滑看实拍</span>
+          <button class="nav-btn" type="button" data-scroll-prev="archiveGallery" aria-label="上一张">‹</button>
+          <button class="nav-btn" type="button" data-scroll-next="archiveGallery" aria-label="下一张">›</button>
+        </div>
+      </div>
+
+      <div class="filmstrip-shell">
+        <div class="sprocket-rail" aria-hidden="true"></div>
+        <div class="hscroll-track" id="archiveGallery" style="padding-left:14px;padding-right:14px;">
+          <article class="photo-card">
+            <div class="film-rebate-top"><span>GEM-25 // 01A</span><span>ISO 3200</span></div>
+            <div class="photo-stage">
+              <img src="media/g25_4.jpg"
+                   alt="流星与仙女座星系 M31"
+                   data-lightbox="2025 往期现场 · 流星与仙女座星系（M31）同框" />
+            </div>
+            <div class="photo-meta">
+              <h4 class="photo-title">流星与仙女座星系</h4>
+              <p class="photo-desc">一道纤细的冬夜流星划过暗空，画幅中央还能清楚辨认出 254 万光年外的 M31 纺锤核心。</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="film-rebate-top"><span>GEM-25 // 02A</span><span>EQ MOUNT</span></div>
+            <div class="photo-stage">
+              <img class="pos-top"
+                   src="media/g25_2.jpg"
+                   alt="猎户座下的赤道仪"
+                   data-lightbox="2025 往期现场 · 猎户座下的赤道仪与深空相机（竖幅完整图）" />
+            </div>
+            <div class="photo-meta">
+              <h4 class="photo-title">猎户座下的赤道仪</h4>
+              <p class="photo-desc">架镜、对极轴、拍深空——除了肉眼等流星，暗夜现场总少不了默默运转的赤道仪。</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="film-rebate-top"><span>GEM-25 // 03A</span><span>BOLIDE</span></div>
+            <div class="photo-stage">
+              <img src="media/g25_3.jpg"
+                   alt="划破冬夜的亮流星"
+                   data-lightbox="2025 往期现场 · 划破冬夜的亮流星" />
+            </div>
+            <div class="photo-meta">
+              <h4 class="photo-title">划破夜幕的亮流星</h4>
+              <p class="photo-desc">足够亮的一颗闪过，整个观测点都会同时响起此起彼伏的惊呼——这就是大家愿意熬通宵的理由。</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="film-rebate-top"><span>GEM-25 // 04A</span><span>STAR TRAILS</span></div>
+            <div class="photo-stage">
+              <img src="media/g25_5.jpg"
+                   alt="湖畔星轨长曝光"
+                   data-lightbox="2025 往期现场 · 湖畔星轨长曝光" />
+            </div>
+            <div class="photo-meta">
+              <h4 class="photo-title">湖畔星轨</h4>
+              <p class="photo-desc">延时堆栈把数小时的地球自转凝成斜雨般的星迹，远山与水面安静承接整片冬夜。</p>
+            </div>
+          </article>
+
+          <article class="photo-card">
+            <div class="film-rebate-top"><span>GEM-25 // 05A</span><span>DAWN 06:45</span></div>
+            <div class="photo-stage">
+              <img src="media/g25_1.jpg"
+                   alt="清晨湖畔日出"
+                   data-lightbox="2025 往期现场 · 守候整夜后的清晨湖畔日出" />
+            </div>
+            <div class="photo-meta">
+              <h4 class="photo-title">通宵后的清晨日出</h4>
+              <p class="photo-desc">从入夜守到晨光微曦，看太阳从薄雾山峦间跃出水面，是一场外拍最治愈的句点。</p>
+            </div>
+          </article>
+
+          <!-- 06A · 疑似陨石标本（烤红薯实拍，严肃科考胶片规格） -->
+          <article class="photo-card">
+            <div class="film-rebate-top"><span>GEM-25 // 06A</span><span>SPECIMEN</span></div>
+            <div class="photo-stage">
+              <img class="real-potato"
+                   src="media/sweet_potato.jpg"
+                   alt="疑似陨石标本 · #GEM-25"
+                   data-lightbox="疑似陨石标本 · #GEM-25：在炭火堆里捕获一枚通体碳化、隐约透出橙光的纺锤状天体。" />
+            </div>
+            <div class="photo-meta">
+              <h4 class="photo-title">疑似陨石标本 · #GEM-25</h4>
+              <p class="photo-desc">在炭火堆里捕获一枚通体碳化、隐约透出橙光的纺锤状天体。</p>
+            </div>
+          </article>
+        </div>
+        <div class="sprocket-rail bottom" aria-hidden="true"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organic Torn Cotton-Paper Edge: Darkroom -> Paper -->
+  <div class="edge-transition edge-night-to-paper" aria-hidden="true">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,44 L0,16 Q720,42 1440,18 L1440,44 Z" fill="#F5EFE4" filter="url(#deckle-edge)"/>
+    </svg>
+  </div>
+
+  <!-- =======================================================================
+       PAPER BAND 05 — 野外装备检核单 + 观星登车通行证报名须知
+       ======================================================================= -->
+  <section class="band-paper">
+    <div class="col">
+      <!-- 07 要带什么 -->
+      <div class="sec-head">
+        <div class="sec-eyebrow">
+          <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#AE6223" stroke-width="1.1"/>
+            <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#AE6223"/>
+          </svg>
+          <span>07 // FIELD KIT CHECKLIST</span>
+          <span class="sec-eyebrow-rule"></span>
+        </div>
+        <h2>要带什么？</h2>
+      </div>
+
+      <p>12 月沿海林区夜里湿冷，<strong>穿够最重要</strong>：</p>
+
+      <div class="kit-sheet">
+        <div class="kit-col warm">
+          <div class="kit-tag">01 // WARMTH FIRST</div>
+          <h4>保暖装备</h4>
+          <ul class="kit-list">
+            <li>厚外套、帽子、围巾</li>
+            <li><strong>手套</strong><span class="hand-mark">（这个一定要有）</span></li>
+            <li><strong>厚袜子</strong><span class="hand-mark">（一定要双层，不然脚会比较冷）</span>与防风鞋</li>
+            <li>暖宝宝、装热水的保温杯</li>
+          </ul>
+        </div>
+        <div class="kit-col utility">
+          <div class="kit-tag">02 // DAILY ESSENTIALS</div>
+          <h4>实用物品</h4>
+          <ul class="kit-list">
+            <li>充电宝</li>
+            <li>个人常用药品</li>
+            <li>纸巾</li>
+            <li>少量零食</li>
+          </ul>
+        </div>
+        <div class="kit-col optional">
+          <div class="kit-tag">03 // OPTIONAL GEAR</div>
+          <h4>选带器材</h4>
+          <ul class="kit-list">
+            <li>防潮垫 / 折叠椅</li>
+            <li>双筒望远镜</li>
+            <li>红光手电（或红玻璃纸）</li>
+            <li>摄影党带好相机、三脚架、快门线与备用电池</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="orbit-divider" aria-hidden="true">
+        <svg viewBox="0 0 280 30" fill="none">
+          <line x1="0" y1="15" x2="104" y2="15" stroke="#BFA98B" stroke-width="0.9"/>
+          <line x1="176" y1="15" x2="280" y2="15" stroke="#BFA98B" stroke-width="0.9"/>
+          <ellipse cx="140" cy="15" rx="25" ry="8.2" transform="rotate(-14 140 15)" stroke="#AE6223" stroke-width="1.15" stroke-opacity="0.78"/>
+          <path d="M144 6.5L145.3 11.4L150.2 12.7L145.3 14L144 18.9L142.7 14L137.8 12.7L142.7 11.4L144 6.5Z" fill="#AE6223"/>
+          <circle cx="123" cy="18.6" r="1.9" fill="#2A4B7B"/>
+        </svg>
+      </div>
+
+      <!-- 08 报名须知 -->
+      <div class="sec-head">
+        <div class="sec-eyebrow">
+          <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+            <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#AE6223" stroke-width="1.1"/>
+            <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#AE6223"/>
+          </svg>
+          <span>08 // REGISTRATION &amp; BOARDING PASS</span>
+          <span class="sec-eyebrow-rule"></span>
+        </div>
+        <h2>报名须知</h2>
+      </div>
+
+      <div class="reg-layout">
+        <ol class="rule-list">
+          <li>
+            <span class="rule-num">01</span>
+            <span>先到先得，报满为止，限 <strong>50</strong> 人，如因人员中途退出产生空位，我们将在活动前一周开放二次报名；</span>
+          </li>
+          <li>
+            <span class="rule-num">02</span>
+            <span>活动预计费用 <strong>230 元/人</strong>（车费 120 元、一顿晚餐 40 元、营地费 30 元、煤炭费/暖宝宝/急救毯共 15 元、帐篷 10 元（若单住需支付 20 元）、睡袋 10 元、防潮垫 5 元；<strong>野鹿荡门票自愿 30 元</strong>）。预报名成功后请按照问卷提示加入微信群方便通知；群内缴费后视为完成报名；</span>
+          </li>
+          <li>
+            <span class="rule-num">03</span>
+            <span>活动开始前 4 天，我们会评估当地天气状况，若不合适，将取消活动并且<strong>全额退款</strong>。若合适，此后个人原因退出将无法退款（可以自行更换递补人员）；</span>
+          </li>
+          <li>
+            <span class="rule-num">04</span>
+            <span>场地以黄海森林公园为主、备选点视天气调整；后续天气决策、集合时间与具体安排均在活动微信群内通知。</span>
+          </li>
+        </ol>
+
+        <!-- Physical Boarding Pass QR Ticket -->
+        <aside class="boarding-ticket">
+          <div class="ticket-top">
+            <span>BOARDING PASS</span>
+            <strong>GEM-2026</strong>
+          </div>
+          <div class="ticket-route">
+            <span>SJTU 闵行</span>
+            <span style="color:var(--amber);">✦ ⟶</span>
+            <span>东台黄海</span>
+          </div>
+          <div class="ticket-body">
+            <a href="https://wj.sjtu.edu.cn/q/sDyhw4Tp" target="_blank" rel="noopener" style="display:block;text-decoration:none;">
+              <div class="qr-box" style="padding:8px;background:#fff;border-style:solid;">
+                <img src="media/qr_registration.png" alt="报名问卷二维码" style="width:128px;height:128px;display:block;margin:0 auto;" />
+              </div>
+            </a>
+            <div style="font-size:12px;color:var(--ink-2);line-height:1.6;">
+              <a href="https://wj.sjtu.edu.cn/q/sDyhw4Tp" target="_blank" rel="noopener" style="color:var(--amber);font-weight:700;text-decoration:none;">点击直达报名问卷 ↗</a><br/>或长按扫码预报名 · 成功后入群
+            </div>
+            <div class="ticket-serial">NO. SJTU-ASTRO-20261212</div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Organic Celestial Dome Arch: Paper -> Weather Band -->
+  <div class="edge-transition edge-paper-to-night" aria-hidden="true">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,44 L0,26 Q720,-6 1440,26 L1440,44 Z" fill="#0E182D" filter="url(#deckle-edge)"/>
+      <path d="M0,28 Q720,-4 1440,28" fill="none" stroke="#DFA85C" stroke-width="1" stroke-opacity="0.45"/>
+    </svg>
+  </div>
+
+  <!-- =======================================================================
+       NIGHT BAND 06 — 附录：多模式云量追踪（横向滚动 5 地卡片 + 全景总览）
+       ======================================================================= -->
+  <section class="band-night" id="weather-appendix">
+    <svg class="graticule-bg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <circle cx="180" cy="560" r="360" fill="none" stroke="#8AB4E8" stroke-width="0.6" stroke-dasharray="3 7"/>
+      <path d="M-40,120 Q620,280 1260,80" fill="none" stroke="#DFA85C" stroke-width="0.6" opacity="0.5"/>
+    </svg>
+
+    <div class="col-wide">
+      <div class="hscroll-header">
+        <div class="sec-head" style="margin-bottom:0;">
+          <div class="sec-eyebrow">
+            <svg width="20" height="16" viewBox="0 0 24 18" fill="none" aria-hidden="true">
+              <ellipse cx="12" cy="9" rx="10" ry="4.2" transform="rotate(-18 12 9)" stroke="#DFA85C" stroke-width="1.1"/>
+              <path d="M14.5 3.5L15.4 6.6L18.5 7.5L15.4 8.4L14.5 11.5L13.6 8.4L10.5 7.5L13.6 6.6L14.5 3.5Z" fill="#F3C77C"/>
+            </svg>
+            <span>APPENDIX // MULTI-MODEL CLOUD ENSEMBLE</span>
+            <span class="sec-eyebrow-rule"></span>
+          </div>
+          <h2>附录：天气预报</h2>
+        </div>
+        <div class="hscroll-controls">
+<span style="font-family:var(--font-mono);font-size:11px;color:var(--gold);padding:5px 10px;border:1px solid rgba(223,168,92,0.35);background:rgba(14,24,45,0.75);">LIVE · T-8d · 自动更新 12/04 02:20 BJT</span>
+          <button class="nav-btn" type="button" data-scroll-prev="weatherGallery" aria-label="上一个地点">‹</button>
+          <button class="nav-btn" type="button" data-scroll-next="weatherGallery" aria-label="下一个地点">›</button>
+        </div>
+      </div>
+
+      <p style="max-width:680px;margin-bottom:14px;">汇集 8 个确定性数值预报与 4 个集合预报的逐小时总云量，横向滑动即可逐一对比各候选地窗口；最终成行与否将于行前 4 天综合最新模式与实况卫星决定。</p>
+
+      <div class="weather-tabs" role="tablist" aria-label="候选地点快速跳转">
+        <button class="weather-tab active" type="button" data-weather-jump="0">主选 · 野鹿荡 / 黄海森林公园</button>
+        <button class="weather-tab" type="button" data-weather-jump="1">备选 · 崇明东滩</button>
+        <button class="weather-tab" type="button" data-weather-jump="2">备选 · 千岛湖</button>
+        <button class="weather-tab" type="button" data-weather-jump="3">备选 · 安徽歙县</button>
+        <button class="weather-tab" type="button" data-weather-jump="4">极大夜 · 闵行校区</button>
+      </div>
+
+      <div class="hscroll-track" id="weatherGallery">
+        <article class="weather-card">
+          <div class="weather-card-tag">
+            <strong>主选点位 · 紧邻东台黄海森林公园</strong>
+            <span>12/12 18:00 → 12/13 06:00</span>
+          </div>
+          <img src="sites/cloud_yld.png?v=202612040220"
+               alt="盐城野鹿荡/黄海森林公园观测夜云量预报"
+               data-lightbox="盐城野鹿荡（紧邻黄海森林公园）· 观测夜多模式云量预报" />
+        </article>
+
+        <article class="weather-card">
+          <div class="weather-card-tag">
+            <strong>备选 01 · 崇明东滩</strong>
+            <span>12/12 18:00 → 12/13 06:00</span>
+          </div>
+          <img src="sites/cloud_dongtan.png?v=202612040220"
+               alt="崇明东滩观测夜云量预报"
+               data-lightbox="崇明东滩 · 观测夜多模式云量预报" />
+        </article>
+
+        <article class="weather-card">
+          <div class="weather-card-tag">
+            <strong>备选 02 · 千岛湖</strong>
+            <span>12/12 18:00 → 12/13 06:00</span>
+          </div>
+          <img src="sites/cloud_qdh.png?v=202612040220"
+               alt="千岛湖观测夜云量预报"
+               data-lightbox="千岛湖 · 观测夜多模式云量预报" />
+        </article>
+
+        <article class="weather-card">
+          <div class="weather-card-tag">
+            <strong>备选 03 · 安徽歙县</strong>
+            <span>12/12 18:00 → 12/13 06:00</span>
+          </div>
+          <img src="sites/cloud_shexian.png?v=202612040220"
+               alt="安徽歙县观测夜云量预报"
+               data-lightbox="安徽歙县 · 观测夜多模式云量预报" />
+        </article>
+
+        <article class="weather-card">
+          <div class="weather-card-tag">
+            <strong>校内加场参考 · 极大夜</strong>
+            <span>12/13 18:00 → 12/14 06:00</span>
+          </div>
+          <img src="sites/cloud_minhang.png?v=202612040220"
+               alt="上海交大闵行校区极大夜云量预报"
+               data-lightbox="上海交大闵行校区 · 极大夜多模式云量预报" />
+        </article>
+      </div>
+
+      <div class="weather-legend">
+        <span><strong style="color:var(--gold);">图例说明：</strong>色块越深越晴朗，越浅云越多；斜线行代表该模式时效尚未覆盖（空白 ≠ 无云）。</span>
+        <span>数据源：ECMWF · NOAA · DWD · UKMO · Météo-France · JMA · CMA · ECCC（经 Open-Meteo）</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Torn edge into Footer -->
+  <div class="edge-transition edge-night-to-paper" aria-hidden="true">
+    <svg viewBox="0 0 1440 44" preserveAspectRatio="none">
+      <path d="M0,44 L0,18 Q720,40 1440,18 L1440,44 Z" fill="#F5EFE4" filter="url(#deckle-edge)"/>
+    </svg>
+  </div>
+
+  <!-- =======================================================================
+       FOOTER — 署名与文艺复兴暖纸社徽
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="col">
+      <div class="footer-credits">
+        图 | 往届同学、网络来源　文 | 李响　　文献调研 | 杜伶芳　排版 | Gemini
+      </div>
+      <div class="footer-badge-wrap">
+        <img src="media/badge_footer.png"
+             alt="关注我们：思源星君 · 上海交通大学天文爱好者协会" />
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片大图预览">
+    <button class="lightbox-close" type="button" id="lightboxClose" aria-label="关闭大图">×</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCap"></div>
+    </div>
+  </div>
+
+  <script>
+    // Horizontal scroll arrow controls
+    document.querySelectorAll('[data-scroll-prev], [data-scroll-next]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const isNext = btn.hasAttribute('data-scroll-next');
+        const id = btn.getAttribute(isNext ? 'data-scroll-next' : 'data-scroll-prev');
+        const track = document.getElementById(id);
+        if (!track) return;
+        const card = track.firstElementChild;
+        const step = card ? card.getBoundingClientRect().width + 20 : 380;
+        track.scrollBy({ left: isNext ? step : -step, behavior: 'smooth' });
+      });
+    });
+
+    // Weather site jump pills
+    const weatherTrack = document.getElementById('weatherGallery');
+    const weatherTabs = Array.from(document.querySelectorAll('[data-weather-jump]'));
+    weatherTabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const idx = Number(tab.getAttribute('data-weather-jump'));
+        const cards = weatherTrack ? weatherTrack.children : [];
+        if (cards[idx]) {
+          weatherTrack.scrollTo({ left: cards[idx].offsetLeft - weatherTrack.offsetLeft, behavior: 'smooth' });
+        }
+        weatherTabs.forEach((t, i) => t.classList.toggle('active', i === idx));
+      });
+    });
+    if (weatherTrack) {
+      weatherTrack.addEventListener('scroll', () => {
+        const cards = Array.from(weatherTrack.children);
+        const center = weatherTrack.scrollLeft + weatherTrack.clientWidth * 0.35;
+        let bestIdx = 0;
+        let bestDist = Infinity;
+        cards.forEach((card, i) => {
+          const dist = Math.abs((card.offsetLeft - weatherTrack.offsetLeft) - center);
+          if (dist < bestDist) { bestDist = dist; bestIdx = i; }
+        });
+        weatherTabs.forEach((t, i) => t.classList.toggle('active', i === bestIdx));
+      }, { passive: true });
+    }
+
+    // Lightbox modal
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCap = document.getElementById('lightboxCap');
+    const lightboxClose = document.getElementById('lightboxClose');
+    function openLightbox(src, cap) {
+      lightboxImg.src = src;
+      lightboxCap.textContent = cap || '';
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    document.querySelectorAll('img[data-lightbox]').forEach((img) => {
+      img.addEventListener('click', () => openLightbox(img.src, img.getAttribute('data-lightbox')));
+    });
+    document.querySelectorAll('[data-lightbox-src]').forEach((btn) => {
+      btn.addEventListener('click', () => openLightbox(
+        btn.getAttribute('data-lightbox-src'),
+        btn.getAttribute('data-lightbox-cap')
+      ));
+    });
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+  </script>
 </body>
 </html>
