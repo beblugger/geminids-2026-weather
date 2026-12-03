@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2026 双子座流星雨 · 观测夜云量实时追踪</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel: #101827;
+      --border: #223250;
+      --text: #eaeef7;
+      --dim: #94a1ba;
+      --gold: #f0be70;
+      --accent: #7fb2ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top, #121d33 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 24px 16px 56px; }
+    header {
+      border: 1px solid var(--border);
+      background: rgba(16, 24, 39, 0.88);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-bottom: 18px;
+    }
+    .eyebrow {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      letter-spacing: 1.4px;
+      color: var(--gold);
+      margin: 0 0 6px;
+    }
+    h1 { margin: 0 0 8px; font-size: 24px; line-height: 1.25; }
+    .meta { margin: 0; font-size: 13px; color: var(--dim); }
+    .meta strong { color: var(--text); }
+    .nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .pill {
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #17233a;
+      border: 1px solid #2b3f63;
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+    }
+    .pill:hover { border-color: var(--gold); color: var(--gold); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+    .card h2 { margin: 0 0 3px; font-size: 16px; color: var(--gold); }
+    .sub { margin: 0; font-size: 12px; color: var(--dim); }
+    .stat {
+      text-align: right;
+      font-size: 12px;
+      white-space: nowrap;
+      color: var(--dim);
+    }
+    .stat strong { display: block; font-size: 15px; color: var(--text); }
+    .stat strong.gold { color: var(--gold); }
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--dim);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="eyebrow">GEMINIDS 2026 // AUTO-UPDATED CLOUD TRACKER · T-8d</p>
+      <h1>2026 双子座流星雨 · 观测夜多模式云量追踪</h1>
+      <p class="meta">最近自动刷新：<strong>2026-12-04 02:00 BJT</strong>（GitHub Actions 每 3 小时抓取 8 确定性模式 + 4 集合预报自动重绘）</p>
+      <div class="nav">
+        <a class="pill" href="#yld">野鹿荡 · 32%</a><a class="pill" href="#dongtan">东滩 · 69%</a><a class="pill" href="#qdh">千岛湖 · 56%</a><a class="pill" href="#shexian">歙县 · 63%</a><a class="pill" href="#minhang">闵行校区 · 87%</a>
+        <a class="pill" href="cloud_all.png?v=202612040200" target="_blank" rel="noopener">5地全景大图 ↗</a>
+        <a class="pill" href="meta.json?v=202612040200" target="_blank" rel="noopener">meta.json</a>
+      </div>
+    </header>
+    <main class="grid">
+      
+        <article class="card" id="yld">
+          <div class="card-head">
+            <div>
+              <h2>主选 · 东台黄海森林公园</h2>
+              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 18:00 – 20:00　适宜度 72</p>
+            </div>
+            <div class="stat">
+              <span class="k">中位云量</span><strong>32%</strong>
+              <span class="k">P(&lt;30%)</span><strong class="gold">10%</strong>
+            </div>
+          </div>
+          <a href="sites/cloud_yld.png?v=202612040200" target="_blank" rel="noopener">
+            <img src="sites/cloud_yld.png?v=202612040200" alt="主选 · 东台黄海森林公园 逐小时云量预报" loading="lazy">
+          </a>
+        </article>
+        <article class="card" id="dongtan">
+          <div class="card-head">
+            <div>
+              <h2>备选 01 · 崇明东滩</h2>
+              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 20:00 – 22:00　适宜度 62</p>
+            </div>
+            <div class="stat">
+              <span class="k">中位云量</span><strong>69%</strong>
+              <span class="k">P(&lt;30%)</span><strong class="gold">10%</strong>
+            </div>
+          </div>
+          <a href="sites/cloud_dongtan.png?v=202612040200" target="_blank" rel="noopener">
+            <img src="sites/cloud_dongtan.png?v=202612040200" alt="备选 01 · 崇明东滩 逐小时云量预报" loading="lazy">
+          </a>
+        </article>
+        <article class="card" id="qdh">
+          <div class="card-head">
+            <div>
+              <h2>备选 02 · 千岛湖</h2>
+              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 01:00 – 03:00　适宜度 63</p>
+            </div>
+            <div class="stat">
+              <span class="k">中位云量</span><strong>56%</strong>
+              <span class="k">P(&lt;30%)</span><strong class="gold">5%</strong>
+            </div>
+          </div>
+          <a href="sites/cloud_qdh.png?v=202612040200" target="_blank" rel="noopener">
+            <img src="sites/cloud_qdh.png?v=202612040200" alt="备选 02 · 千岛湖 逐小时云量预报" loading="lazy">
+          </a>
+        </article>
+        <article class="card" id="shexian">
+          <div class="card-head">
+            <div>
+              <h2>备选 03 · 安徽歙县</h2>
+              <p class="sub">12/12 18:00 → 12/13 06:00 · 最佳窗口 22:00 – 00:00　适宜度 59</p>
+            </div>
+            <div class="stat">
+              <span class="k">中位云量</span><strong>63%</strong>
+              <span class="k">P(&lt;30%)</span><strong class="gold">5%</strong>
+            </div>
+          </div>
+          <a href="sites/cloud_shexian.png?v=202612040200" target="_blank" rel="noopener">
+            <img src="sites/cloud_shexian.png?v=202612040200" alt="备选 03 · 安徽歙县 逐小时云量预报" loading="lazy">
+          </a>
+        </article>
+        <article class="card" id="minhang">
+          <div class="card-head">
+            <div>
+              <h2>校内加场参考 · 极大夜</h2>
+              <p class="sub">12/13 18:00 → 12/14 06:00 · 最佳窗口 03:00 – 05:00　适宜度 34</p>
+            </div>
+            <div class="stat">
+              <span class="k">中位云量</span><strong>87%</strong>
+              <span class="k">P(&lt;30%)</span><strong class="gold">3%</strong>
+            </div>
+          </div>
+          <a href="sites/cloud_minhang.png?v=202612040200" target="_blank" rel="noopener">
+            <img src="sites/cloud_minhang.png?v=202612040200" alt="校内加场参考 · 极大夜 逐小时云量预报" loading="lazy">
+          </a>
+        </article>
+    </main>
+    <footer>
+      数据源：ECMWF · NOAA/NCEP · DWD · UKMO · Météo-France · JMA · CMA · ECCC（经 Open-Meteo）<br>
+      模式预报非实况，出发前请结合 METAR 与风云四号 / 葵花九号卫星云图复核。
+    </footer>
+  </div>
+</body>
+</html>

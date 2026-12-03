@@ -1,0 +1,572 @@
+{
+  "primary_date": "2026-12-12",
+  "fetched_at": "2026-12-04T02:00:59+08:00",
+  "t_days": 8,
+  "sites": {
+    "yld": {
+      "night": "2026-12-12",
+      "name": "野鹿荡",
+      "title": "主选 · 东台黄海森林公园",
+      "median_cloud": 32.0,
+      "p_clear": 10.1,
+      "headline": "最佳窗口 18:00 – 20:00　适宜度 72",
+      "meta": {
+        "endpoints": {
+          "det": "https://api.open-meteo.com/v1/forecast?latitude=32.875&longitude=120.875&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
+          "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=32.875&longitude=120.875&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
+        },
+        "errors": []
+      },
+      "sources": [
+        {
+          "key": "ecmwf_ifs025",
+          "label": "ECMWF IFS",
+          "kind": "det",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "gfs_seamless",
+          "label": "GFS",
+          "kind": "det",
+          "last_valid": "2026-12-19T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_seamless",
+          "label": "ICON",
+          "kind": "det",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "ukmo_seamless",
+          "label": "UM",
+          "kind": "det",
+          "last_valid": "2026-12-10T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "meteofrance_seamless",
+          "label": "ARPEGE",
+          "kind": "det",
+          "last_valid": "2026-12-08T02:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "jma_seamless",
+          "label": "GSM",
+          "kind": "det",
+          "last_valid": "2026-12-14T13:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "cma_grapes_global",
+          "label": "GRAPES",
+          "kind": "det",
+          "last_valid": "2026-12-04T13:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_seamless",
+          "label": "GEM",
+          "kind": "det",
+          "last_valid": "2026-12-13T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ecmwf_ifs025",
+          "label": "EC-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ncep_gefs025",
+          "label": "GEFS",
+          "kind": "ens",
+          "last_valid": "2026-12-13T22:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_global",
+          "label": "ICON-EPS",
+          "kind": "ens",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_global",
+          "label": "GEM-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-19T23:00",
+          "error": null,
+          "hours": 12
+        }
+      ]
+    },
+    "dongtan": {
+      "night": "2026-12-12",
+      "name": "东滩",
+      "title": "备选 01 · 崇明东滩",
+      "median_cloud": 69.0,
+      "p_clear": 9.6,
+      "headline": "最佳窗口 20:00 – 22:00　适宜度 62",
+      "meta": {
+        "endpoints": {
+          "det": "https://api.open-meteo.com/v1/forecast?latitude=31.49&longitude=121.05&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
+          "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=31.49&longitude=121.05&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
+        },
+        "errors": []
+      },
+      "sources": [
+        {
+          "key": "ecmwf_ifs025",
+          "label": "ECMWF IFS",
+          "kind": "det",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "gfs_seamless",
+          "label": "GFS",
+          "kind": "det",
+          "last_valid": "2026-12-19T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_seamless",
+          "label": "ICON",
+          "kind": "det",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "ukmo_seamless",
+          "label": "UM",
+          "kind": "det",
+          "last_valid": "2026-12-10T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "meteofrance_seamless",
+          "label": "ARPEGE",
+          "kind": "det",
+          "last_valid": "2026-12-08T02:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "jma_seamless",
+          "label": "GSM",
+          "kind": "det",
+          "last_valid": "2026-12-14T13:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "cma_grapes_global",
+          "label": "GRAPES",
+          "kind": "det",
+          "last_valid": "2026-12-04T13:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_seamless",
+          "label": "GEM",
+          "kind": "det",
+          "last_valid": "2026-12-13T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ecmwf_ifs025",
+          "label": "EC-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ncep_gefs025",
+          "label": "GEFS",
+          "kind": "ens",
+          "last_valid": "2026-12-13T22:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_global",
+          "label": "ICON-EPS",
+          "kind": "ens",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_global",
+          "label": "GEM-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-19T23:00",
+          "error": null,
+          "hours": 12
+        }
+      ]
+    },
+    "qdh": {
+      "night": "2026-12-12",
+      "name": "千岛湖",
+      "title": "备选 02 · 千岛湖",
+      "median_cloud": 56.0,
+      "p_clear": 4.6,
+      "headline": "最佳窗口 01:00 – 03:00　适宜度 63",
+      "meta": {
+        "endpoints": {
+          "det": "https://api.open-meteo.com/v1/forecast?latitude=29.5139&longitude=118.7708&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
+          "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=29.5139&longitude=118.7708&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
+        },
+        "errors": []
+      },
+      "sources": [
+        {
+          "key": "ecmwf_ifs025",
+          "label": "ECMWF IFS",
+          "kind": "det",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "gfs_seamless",
+          "label": "GFS",
+          "kind": "det",
+          "last_valid": "2026-12-19T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_seamless",
+          "label": "ICON",
+          "kind": "det",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "ukmo_seamless",
+          "label": "UM",
+          "kind": "det",
+          "last_valid": "2026-12-10T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "meteofrance_seamless",
+          "label": "ARPEGE",
+          "kind": "det",
+          "last_valid": "2026-12-08T02:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "jma_seamless",
+          "label": "GSM",
+          "kind": "det",
+          "last_valid": "2026-12-14T13:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "cma_grapes_global",
+          "label": "GRAPES",
+          "kind": "det",
+          "last_valid": "2026-12-04T13:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_seamless",
+          "label": "GEM",
+          "kind": "det",
+          "last_valid": "2026-12-13T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ecmwf_ifs025",
+          "label": "EC-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ncep_gefs025",
+          "label": "GEFS",
+          "kind": "ens",
+          "last_valid": "2026-12-13T22:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_global",
+          "label": "ICON-EPS",
+          "kind": "ens",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_global",
+          "label": "GEM-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-19T23:00",
+          "error": null,
+          "hours": 12
+        }
+      ]
+    },
+    "shexian": {
+      "night": "2026-12-12",
+      "name": "歙县",
+      "title": "备选 03 · 安徽歙县",
+      "median_cloud": 63.0,
+      "p_clear": 5.2,
+      "headline": "最佳窗口 22:00 – 00:00　适宜度 59",
+      "meta": {
+        "endpoints": {
+          "det": "https://api.open-meteo.com/v1/forecast?latitude=29.867&longitude=118.437&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
+          "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=29.867&longitude=118.437&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
+        },
+        "errors": []
+      },
+      "sources": [
+        {
+          "key": "ecmwf_ifs025",
+          "label": "ECMWF IFS",
+          "kind": "det",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "gfs_seamless",
+          "label": "GFS",
+          "kind": "det",
+          "last_valid": "2026-12-19T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_seamless",
+          "label": "ICON",
+          "kind": "det",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "ukmo_seamless",
+          "label": "UM",
+          "kind": "det",
+          "last_valid": "2026-12-10T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "meteofrance_seamless",
+          "label": "ARPEGE",
+          "kind": "det",
+          "last_valid": "2026-12-08T02:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "jma_seamless",
+          "label": "GSM",
+          "kind": "det",
+          "last_valid": "2026-12-14T13:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "cma_grapes_global",
+          "label": "GRAPES",
+          "kind": "det",
+          "last_valid": "2026-12-04T13:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_seamless",
+          "label": "GEM",
+          "kind": "det",
+          "last_valid": "2026-12-13T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ecmwf_ifs025",
+          "label": "EC-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ncep_gefs025",
+          "label": "GEFS",
+          "kind": "ens",
+          "last_valid": "2026-12-13T22:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_global",
+          "label": "ICON-EPS",
+          "kind": "ens",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_global",
+          "label": "GEM-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-19T23:00",
+          "error": null,
+          "hours": 12
+        }
+      ]
+    },
+    "minhang": {
+      "night": "2026-12-13",
+      "name": "闵行校区",
+      "title": "校内加场参考 · 极大夜",
+      "median_cloud": 87.0,
+      "p_clear": 3.3,
+      "headline": "最佳窗口 03:00 – 05:00　适宜度 34",
+      "meta": {
+        "endpoints": {
+          "det": "https://api.open-meteo.com/v1/forecast?latitude=31.0249&longitude=121.4424&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
+          "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=31.0249&longitude=121.4424&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
+        },
+        "errors": []
+      },
+      "sources": [
+        {
+          "key": "ecmwf_ifs025",
+          "label": "ECMWF IFS",
+          "kind": "det",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "gfs_seamless",
+          "label": "GFS",
+          "kind": "det",
+          "last_valid": "2026-12-19T20:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "icon_seamless",
+          "label": "ICON",
+          "kind": "det",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "ukmo_seamless",
+          "label": "UM",
+          "kind": "det",
+          "last_valid": "2026-12-10T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "meteofrance_seamless",
+          "label": "ARPEGE",
+          "kind": "det",
+          "last_valid": "2026-12-08T02:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "jma_seamless",
+          "label": "GSM",
+          "kind": "det",
+          "last_valid": "2026-12-14T13:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "cma_grapes_global",
+          "label": "GRAPES",
+          "kind": "det",
+          "last_valid": "2026-12-04T13:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_seamless",
+          "label": "GEM",
+          "kind": "det",
+          "last_valid": "2026-12-13T20:00",
+          "error": null,
+          "hours": 3
+        },
+        {
+          "key": "ecmwf_ifs025",
+          "label": "EC-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-18T10:00",
+          "error": null,
+          "hours": 12
+        },
+        {
+          "key": "ncep_gefs025",
+          "label": "GEFS",
+          "kind": "ens",
+          "last_valid": "2026-12-13T22:00",
+          "error": null,
+          "hours": 5
+        },
+        {
+          "key": "icon_global",
+          "label": "ICON-EPS",
+          "kind": "ens",
+          "last_valid": "2026-12-11T08:00",
+          "error": "目标夜已超出时效",
+          "hours": 0
+        },
+        {
+          "key": "gem_global",
+          "label": "GEM-ENS",
+          "kind": "ens",
+          "last_valid": "2026-12-19T23:00",
+          "error": null,
+          "hours": 12
+        }
+      ]
+    }
+  }
+}

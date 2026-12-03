@@ -1,0 +1,57 @@
+name: Update Geminids 2026 Cloud Forecast
+
+on:
+  schedule:
+    # 每 3 小时自动刷新一次（UTC 0,3,6,9,12,15,18,21 → 北京时间 08,11,14,17,20,23,02,05）
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-weather
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Skip scheduled runs after event
+        if: github.event_name == 'schedule'
+        run: |
+          if [ "$(date -u +%Y%m%d)" -gt "20261215" ]; then
+            echo "Event has passed; skipping scheduled update."
+            exit 0
+          fi
+
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install CJK font & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          python -m pip install --upgrade pip -q
+          pip install -q matplotlib numpy
+
+      - name: Fetch multi-model cloud data and render charts
+        run: python3 cloud_aggregate.py --out docs
+
+      - name: Commit & push updated forecast
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          TS=$(TZ='Asia/Shanghai' date '+%Y-%m-%d %H:%M BJT')
+          git commit -m "chore(weather): auto-update cloud forecast ($TS)"
+          git push
