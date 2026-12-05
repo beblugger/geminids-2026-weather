@@ -1,6 +1,6 @@
 {
   "primary_date": "2026-12-12",
-  "fetched_at": "2026-12-05T19:39:05+08:00",
+  "fetched_at": "2026-12-05T21:39:32+08:00",
   "t_days": 7,
   "sites": {
     "yld": {
@@ -8,7 +8,7 @@
       "name": "野鹿荡",
       "title": "主选 · 东台黄海森林公园",
       "median_cloud": 92.0,
-      "p_clear": 5.1,
+      "p_clear": 5.6,
       "headline": "最佳窗口 22:00 – 00:00　适宜度 33",
       "meta": {
         "endpoints": {
@@ -70,7 +70,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-10T07:00",
+          "last_valid": "2026-12-10T13:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -94,7 +94,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2026-12-15T10:00",
+          "last_valid": "2026-12-15T16:00",
           "error": null,
           "hours": 12
         },
@@ -121,7 +121,7 @@
       "name": "东滩",
       "title": "备选 01 · 崇明东滩",
       "median_cloud": 94.0,
-      "p_clear": 3.5,
+      "p_clear": 2.9,
       "headline": "最佳窗口 21:00 – 23:00　适宜度 27",
       "meta": {
         "endpoints": {
@@ -183,7 +183,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-10T07:00",
+          "last_valid": "2026-12-10T13:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -207,7 +207,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2026-12-15T10:00",
+          "last_valid": "2026-12-15T16:00",
           "error": null,
           "hours": 12
         },
@@ -296,7 +296,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-10T07:00",
+          "last_valid": "2026-12-10T13:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -320,7 +320,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2026-12-15T10:00",
+          "last_valid": "2026-12-15T16:00",
           "error": null,
           "hours": 12
         },
@@ -409,7 +409,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-10T07:00",
+          "last_valid": "2026-12-10T13:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -433,7 +433,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2026-12-15T10:00",
+          "last_valid": "2026-12-15T16:00",
           "error": null,
           "hours": 12
         },
@@ -456,12 +456,12 @@
       ]
     },
     "minhang": {
-      "night": "2026-12-13",
+      "night": "2026-12-14",
       "name": "闵行校区",
       "title": "校内加场参考 · 极大夜",
       "median_cloud": 99.0,
-      "p_clear": 1.1,
-      "headline": "最佳窗口 03:00 – 05:00　适宜度 26",
+      "p_clear": 5.3,
+      "headline": "最佳窗口 03:00 – 05:00　适宜度 33",
       "meta": {
         "endpoints": {
           "det": "https://api.open-meteo.com/v1/forecast?latitude=31.0249&longitude=121.4424&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
@@ -522,7 +522,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-10T07:00",
+          "last_valid": "2026-12-10T13:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -546,7 +546,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2026-12-15T10:00",
+          "last_valid": "2026-12-15T16:00",
           "error": null,
           "hours": 12
         },

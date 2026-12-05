@@ -80,7 +80,7 @@ SITES = [
         lat=31.0249,
         lon=121.4424,
         metar="ZSSS",
-        night="2026-12-13",
+        night="2026-12-14",
         badge="极大夜",
     ),
 ]
@@ -554,7 +554,7 @@ def render_overview(results, out_png: Path, t_now: dt.datetime, T_days: int):
              color=C_TXT_DIM, va="top", ha="left")
     fig.text(0.014, 0.905, "观测夜多模式云量整合", fontsize=34, fontweight="bold",
              color=C_TXT, va="top", ha="left")
-    fig.text(0.015, 0.822, "12/12 18:00→12/13 06:00 BJT（闵行校区为 12/13 极大夜） · 8 确定性模式 + 4 集合预报",
+    fig.text(0.015, 0.822, "12/12 18:00→12/13 06:00 BJT（闵行校区为 12/14–12/15 极大夜） · 8 确定性模式 + 4 集合预报",
              fontsize=11.0, color=C_TXT_FAINT, va="top", ha="left")
 
     fig.text(0.985, 0.952, f'自动刷新 {t_now.strftime("%Y-%m-%d %H:%M")} BJT',

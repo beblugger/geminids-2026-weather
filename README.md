@@ -10,7 +10,7 @@
   - 备选 01 · 崇明东滩：`docs/sites/cloud_dongtan.png`
   - 备选 02 · 千岛湖：`docs/sites/cloud_qdh.png`
   - 备选 03 · 安徽歙县：`docs/sites/cloud_shexian.png`
-  - 校内加场 · 闵行校区（12/13 极大夜）：`docs/sites/cloud_minhang.png`
+  - 校内加场 · 闵行校区（12/14–12/15 极大夜）：`docs/sites/cloud_minhang.png`
 - **5 地全景总览**：`docs/cloud_all.png`
 - **结构化数据**：`docs/meta.json`
 
