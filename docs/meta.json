@@ -1,6 +1,6 @@
 {
   "primary_date": "2026-12-12",
-  "fetched_at": "2026-12-17T07:52:26+08:00",
+  "fetched_at": "2026-12-17T13:13:40+08:00",
   "t_days": -5,
   "sites": {
     "yld": {
@@ -54,7 +54,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-21T08:00",
+          "last_valid": "2026-12-21T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -70,7 +70,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-21T19:00",
+          "last_valid": "2026-12-22T01:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -102,7 +102,7 @@
           "key": "icon_global",
           "label": "ICON-EPS",
           "kind": "ens",
-          "last_valid": "2026-12-24T08:00",
+          "last_valid": "2026-12-24T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -167,7 +167,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-21T08:00",
+          "last_valid": "2026-12-21T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -183,7 +183,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-21T19:00",
+          "last_valid": "2026-12-22T01:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -215,7 +215,7 @@
           "key": "icon_global",
           "label": "ICON-EPS",
           "kind": "ens",
-          "last_valid": "2026-12-24T08:00",
+          "last_valid": "2026-12-24T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -280,7 +280,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-21T08:00",
+          "last_valid": "2026-12-21T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -296,7 +296,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-21T19:00",
+          "last_valid": "2026-12-22T01:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -328,7 +328,7 @@
           "key": "icon_global",
           "label": "ICON-EPS",
           "kind": "ens",
-          "last_valid": "2026-12-24T08:00",
+          "last_valid": "2026-12-24T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -393,7 +393,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-21T08:00",
+          "last_valid": "2026-12-21T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -409,7 +409,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-21T19:00",
+          "last_valid": "2026-12-22T01:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -441,7 +441,7 @@
           "key": "icon_global",
           "label": "ICON-EPS",
           "kind": "ens",
-          "last_valid": "2026-12-24T08:00",
+          "last_valid": "2026-12-24T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -506,7 +506,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-21T08:00",
+          "last_valid": "2026-12-21T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -522,7 +522,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-21T19:00",
+          "last_valid": "2026-12-22T01:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -554,7 +554,7 @@
           "key": "icon_global",
           "label": "ICON-EPS",
           "kind": "ens",
-          "last_valid": "2026-12-24T08:00",
+          "last_valid": "2026-12-24T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
