@@ -1,6 +1,6 @@
 {
   "primary_date": "2026-12-12",
-  "fetched_at": "2026-12-23T00:33:31+08:00",
+  "fetched_at": "2026-12-23T06:53:27+08:00",
   "t_days": -11,
   "sites": {
     "yld": {
@@ -22,7 +22,7 @@
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -30,7 +30,7 @@
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-07T14:00",
+          "last_valid": "2027-01-07T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -38,7 +38,7 @@
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2026-12-29T20:00",
+          "last_valid": "2026-12-30T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -46,7 +46,7 @@
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2026-12-29T08:00",
+          "last_valid": "2026-12-29T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -54,7 +54,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-26T20:00",
+          "last_valid": "2026-12-27T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -62,7 +62,7 @@
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-02T08:00",
+          "last_valid": "2027-01-02T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -70,7 +70,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-27T14:00",
+          "last_valid": "2026-12-27T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -78,7 +78,7 @@
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-01T08:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -86,7 +86,7 @@
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -94,7 +94,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-01T14:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -135,7 +135,7 @@
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -143,7 +143,7 @@
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-07T14:00",
+          "last_valid": "2027-01-07T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -151,7 +151,7 @@
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2026-12-29T20:00",
+          "last_valid": "2026-12-30T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -159,7 +159,7 @@
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2026-12-29T08:00",
+          "last_valid": "2026-12-29T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -167,7 +167,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-26T20:00",
+          "last_valid": "2026-12-27T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -175,7 +175,7 @@
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-02T08:00",
+          "last_valid": "2027-01-02T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -183,7 +183,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-27T14:00",
+          "last_valid": "2026-12-27T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -191,7 +191,7 @@
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-01T08:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -199,7 +199,7 @@
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -207,7 +207,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-01T14:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -248,7 +248,7 @@
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -256,7 +256,7 @@
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-07T14:00",
+          "last_valid": "2027-01-07T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -264,7 +264,7 @@
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2026-12-29T20:00",
+          "last_valid": "2026-12-30T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -272,7 +272,7 @@
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2026-12-29T08:00",
+          "last_valid": "2026-12-29T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -280,7 +280,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-26T20:00",
+          "last_valid": "2026-12-27T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -288,7 +288,7 @@
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-02T08:00",
+          "last_valid": "2027-01-02T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -296,7 +296,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-27T14:00",
+          "last_valid": "2026-12-27T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -304,7 +304,7 @@
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-01T08:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -312,7 +312,7 @@
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -320,7 +320,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-01T14:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -361,7 +361,7 @@
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -369,7 +369,7 @@
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-07T14:00",
+          "last_valid": "2027-01-07T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -377,7 +377,7 @@
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2026-12-29T20:00",
+          "last_valid": "2026-12-30T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -385,7 +385,7 @@
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2026-12-29T08:00",
+          "last_valid": "2026-12-29T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -393,7 +393,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-26T20:00",
+          "last_valid": "2026-12-27T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -401,7 +401,7 @@
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-02T08:00",
+          "last_valid": "2027-01-02T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -409,7 +409,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-27T14:00",
+          "last_valid": "2026-12-27T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -417,7 +417,7 @@
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-01T08:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -425,7 +425,7 @@
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -433,7 +433,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-01T14:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -474,7 +474,7 @@
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -482,7 +482,7 @@
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-07T14:00",
+          "last_valid": "2027-01-07T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -490,7 +490,7 @@
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2026-12-29T20:00",
+          "last_valid": "2026-12-30T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -498,7 +498,7 @@
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2026-12-29T08:00",
+          "last_valid": "2026-12-29T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -506,7 +506,7 @@
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2026-12-26T20:00",
+          "last_valid": "2026-12-27T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -514,7 +514,7 @@
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-02T08:00",
+          "last_valid": "2027-01-02T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -522,7 +522,7 @@
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2026-12-27T14:00",
+          "last_valid": "2026-12-27T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -530,7 +530,7 @@
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-01T08:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -538,7 +538,7 @@
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-06T08:00",
+          "last_valid": "2027-01-06T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -546,7 +546,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-01T14:00",
+          "last_valid": "2027-01-01T20:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
