@@ -1,6 +1,6 @@
 {
   "primary_date": "2026-12-12",
-  "fetched_at": "2026-12-31T13:39:44+08:00",
+  "fetched_at": "2026-12-31T22:07:06+08:00",
   "t_days": -19,
   "sites": {
     "yld": {
@@ -15,78 +15,80 @@
           "det": "https://api.open-meteo.com/v1/forecast?latitude=32.875&longitude=120.875&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
           "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=32.875&longitude=120.875&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
         },
-        "errors": []
+        "errors": [
+          "det: HTTPError: HTTP Error 429: Too Many Requests"
+        ]
       },
       "sources": [
         {
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-14T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-15T23:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2027-01-07T08:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2027-01-06T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2027-01-04T14:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-10T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2027-01-05T02:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-09T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-14T20:00",
+          "last_valid": "2027-01-15T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -94,7 +96,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-10T02:00",
+          "last_valid": "2027-01-10T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -128,78 +130,80 @@
           "det": "https://api.open-meteo.com/v1/forecast?latitude=31.49&longitude=121.05&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
           "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=31.49&longitude=121.05&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
         },
-        "errors": []
+        "errors": [
+          "det: HTTPError: HTTP Error 429: Too Many Requests"
+        ]
       },
       "sources": [
         {
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-14T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-15T23:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2027-01-07T08:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2027-01-06T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2027-01-04T14:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-10T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2027-01-05T02:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-09T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-14T20:00",
+          "last_valid": "2027-01-15T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -207,7 +211,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-10T02:00",
+          "last_valid": "2027-01-10T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -241,78 +245,80 @@
           "det": "https://api.open-meteo.com/v1/forecast?latitude=29.5139&longitude=118.7708&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
           "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=29.5139&longitude=118.7708&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
         },
-        "errors": []
+        "errors": [
+          "det: HTTPError: HTTP Error 429: Too Many Requests"
+        ]
       },
       "sources": [
         {
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-14T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-15T23:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2027-01-07T08:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2027-01-06T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2027-01-04T14:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-10T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2027-01-05T02:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-09T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-14T20:00",
+          "last_valid": "2027-01-15T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -320,7 +326,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-10T02:00",
+          "last_valid": "2027-01-10T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -354,78 +360,80 @@
           "det": "https://api.open-meteo.com/v1/forecast?latitude=29.867&longitude=118.437&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
           "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=29.867&longitude=118.437&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
         },
-        "errors": []
+        "errors": [
+          "det: HTTPError: HTTP Error 429: Too Many Requests"
+        ]
       },
       "sources": [
         {
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-14T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-15T23:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2027-01-07T08:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2027-01-06T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2027-01-04T14:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-10T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2027-01-05T02:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-09T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-14T20:00",
+          "last_valid": "2027-01-15T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -433,7 +441,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-10T02:00",
+          "last_valid": "2027-01-10T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -467,78 +475,80 @@
           "det": "https://api.open-meteo.com/v1/forecast?latitude=31.0249&longitude=121.4424&hourly=cloud_cover%2Ccloud_cover_low%2Ccloud_cover_mid%2Ccloud_cover_high&models=ecmwf_ifs025%2Cgfs_seamless%2Cicon_seamless%2Cukmo_seamless%2Cmeteofrance_seamless%2Cjma_seamless%2Ccma_grapes_global%2Cgem_seamless&forecast_days=16&timezone=Asia%2FShanghai",
           "ens": "https://ensemble-api.open-meteo.com/v1/ensemble?latitude=31.0249&longitude=121.4424&hourly=cloud_cover&models=ecmwf_ifs025%2Cncep_gefs025%2Cicon_global%2Cgem_global&forecast_days=16&timezone=Asia%2FShanghai"
         },
-        "errors": []
+        "errors": [
+          "det: HTTPError: HTTP Error 429: Too Many Requests"
+        ]
       },
       "sources": [
         {
           "key": "ecmwf_ifs025",
           "label": "ECMWF IFS",
           "kind": "det",
-          "last_valid": "2027-01-14T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gfs_seamless",
           "label": "GFS",
           "kind": "det",
-          "last_valid": "2027-01-15T23:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "icon_seamless",
           "label": "ICON",
           "kind": "det",
-          "last_valid": "2027-01-07T08:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ukmo_seamless",
           "label": "UM",
           "kind": "det",
-          "last_valid": "2027-01-06T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "meteofrance_seamless",
           "label": "ARPEGE",
           "kind": "det",
-          "last_valid": "2027-01-04T14:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "jma_seamless",
           "label": "GSM",
           "kind": "det",
-          "last_valid": "2027-01-10T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "cma_grapes_global",
           "label": "GRAPES",
           "kind": "det",
-          "last_valid": "2027-01-05T02:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "gem_seamless",
           "label": "GEM",
           "kind": "det",
-          "last_valid": "2027-01-09T20:00",
-          "error": "目标夜已超出时效",
+          "last_valid": null,
+          "error": null,
           "hours": 0
         },
         {
           "key": "ecmwf_ifs025",
           "label": "EC-ENS",
           "kind": "ens",
-          "last_valid": "2027-01-14T20:00",
+          "last_valid": "2027-01-15T08:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
@@ -546,7 +556,7 @@
           "key": "ncep_gefs025",
           "label": "GEFS",
           "kind": "ens",
-          "last_valid": "2027-01-10T02:00",
+          "last_valid": "2027-01-10T14:00",
           "error": "目标夜已超出时效",
           "hours": 0
         },
